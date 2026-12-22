@@ -65,5 +65,3 @@
     <img src="assets/light_metrics.svg" width="100%" alt="Coding metrics: active days, streaks, best day, counted files">
   </picture>
 </p>
-
-### About Me | Обо мне
