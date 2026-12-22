@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="326" viewBox="0 0 1000 326" role="img" aria-label="GitHub statistics" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono','Liberation Mono',Consolas,Menlo,monospace">
+  <title>GitHub statistics</title>
+  <desc>Public repositories, commits authored by the user, stars, followers, contributions in the last year, and lines of code in source files.</desc>
+  <rect x="0" y="0" width="1000" height="326" fill="#f3f3f0"/>
+  <rect x="0.5" y="0.5" width="999" height="325" fill="none" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="36" y="40" font-size="15" fill="#121212" font-weight="700" letter-spacing="3">GITHUB STATISTICS</text>
+  <text x="964" y="40" font-size="10" fill="#5c5c57" text-anchor="end" letter-spacing="1.5">DATA THROUGH 2026-09-10</text>
+  <line x1="36" y1="56" x2="964" y2="56" stroke="#d5d5cf" stroke-width="1"/>
+  <rect x="36" y="76" width="300" height="84" fill="#fbfbf9" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="50" y="98" font-size="10" fill="#96968f" letter-spacing="1">01</text>
+  <text x="72" y="98" font-size="10" fill="#5c5c57" letter-spacing="1.2">PUBLIC REPOSITORIES</text>
+  <text x="50" y="140" font-size="30" fill="#121212" font-weight="800">19</text>
+  <rect x="350" y="76" width="300" height="84" fill="#fbfbf9" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="364" y="98" font-size="10" fill="#96968f" letter-spacing="1">02</text>
+  <text x="386" y="98" font-size="10" fill="#5c5c57" letter-spacing="1.2">TOTAL COMMITS</text>
+  <text x="364" y="140" font-size="30" fill="#121212" font-weight="800">135</text>
+  <rect x="664" y="76" width="300" height="84" fill="#fbfbf9" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="678" y="98" font-size="10" fill="#96968f" letter-spacing="1">03</text>
+  <text x="700" y="98" font-size="10" fill="#5c5c57" letter-spacing="1.2">STARS RECEIVED</text>
+  <text x="678" y="140" font-size="30" fill="#121212" font-weight="800">4</text>
+  <rect x="36" y="174" width="300" height="84" fill="#fbfbf9" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="50" y="196" font-size="10" fill="#96968f" letter-spacing="1">04</text>
+  <text x="72" y="196" font-size="10" fill="#5c5c57" letter-spacing="1.2">FOLLOWERS</text>
+  <text x="50" y="238" font-size="30" fill="#121212" font-weight="800">3</text>
+  <rect x="350" y="174" width="300" height="84" fill="#fbfbf9" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="364" y="196" font-size="10" fill="#96968f" letter-spacing="1">05</text>
+  <text x="386" y="196" font-size="10" fill="#5c5c57" letter-spacing="1.2">CONTRIBUTIONS · 1Y</text>
+  <text x="364" y="238" font-size="30" fill="#121212" font-weight="800">150</text>
+  <rect x="664" y="174" width="300" height="84" fill="#fbfbf9" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="678" y="196" font-size="10" fill="#96968f" letter-spacing="1">06</text>
+  <text x="700" y="196" font-size="10" fill="#5c5c57" letter-spacing="1.2">LINES OF CODE</text>
+  <text x="678" y="238" font-size="30" fill="#121212" font-weight="800">164,318</text>
+  <text x="36" y="302" font-size="10" fill="#96968f" letter-spacing="1.0">0 REPOSITORIES UPDATED IN 30 DAYS · LOC = NON-EMPTY LINES IN SOURCE FILES</text>
+</svg>

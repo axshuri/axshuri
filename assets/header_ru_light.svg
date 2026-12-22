@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="ARshi — профиль GitHub" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono','Liberation Mono',Consolas,Menlo,monospace">
+  <title>ARshi — профиль GitHub</title>
+  <desc>Monochrome header with the display name, full name, tagline, and GitHub handle.</desc>
+  <rect x="0" y="0" width="1000" height="240" fill="#f3f3f0"/>
+  <rect x="0" y="0" width="8" height="240" fill="#121212"/>
+  <rect x="0.5" y="0.5" width="999" height="239" fill="none" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="36" y="34" font-size="10" fill="#96968f" font-weight="600" letter-spacing="2.5">ПРОФИЛЬ / GITHUB</text>
+  <text x="964" y="34" font-size="10" fill="#5c5c57" text-anchor="end" letter-spacing="2">GITHUB.COM/AXSHURI</text>
+  <line x1="36" y1="50" x2="964" y2="50" stroke="#d5d5cf" stroke-width="1"/>
+  <text x="42" y="135" font-size="86" fill="none" font-weight="800" letter-spacing="6" stroke="#d5d5cf" stroke-width="1.5">ARSHI</text>
+  <text x="36" y="129" font-size="86" fill="#121212" font-weight="800" letter-spacing="6">ARSHI</text>
+  <text x="40" y="158" font-size="15" fill="#5c5c57" font-weight="600" letter-spacing="3">ARSHIA SABZEVARI</text>
+  <line x1="36" y1="174" x2="964" y2="174" stroke="#d5d5cf" stroke-width="1"/>
+  <rect x="640" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="649" y="92" width="2" height="42" fill="#121212" opacity="0.4"/>
+  <rect x="654" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="662" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="670" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="680" y="76" width="6" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="689" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="698" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="705" y="92" width="2" height="42" fill="#121212" opacity="0.9"/>
+  <rect x="710" y="92" width="2" height="42" fill="#121212" opacity="0.4"/>
+  <rect x="715" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="723" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="730" y="92" width="2" height="42" fill="#121212" opacity="0.9"/>
+  <rect x="736" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="743" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="752" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="759" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="769" y="92" width="2" height="42" fill="#121212" opacity="0.4"/>
+  <rect x="775" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="783" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="791" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="799" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="806" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="815" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="822" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="830" y="92" width="2" height="42" fill="#121212" opacity="0.4"/>
+  <rect x="835" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="842" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="849" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="856" y="76" width="6" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="865" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="874" y="76" width="6" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="884" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="893" y="92" width="2" height="42" fill="#121212" opacity="0.4"/>
+  <rect x="898" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="906" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="914" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="924" y="76" width="6" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="933" y="76" width="6" height="58" fill="#121212" opacity="0.9"/>
+  <rect x="942" y="76" width="4" height="58" fill="#121212" opacity="0.4"/>
+  <rect x="949" y="92" width="2" height="42" fill="#121212" opacity="0.9"/>
+  <rect x="954" y="92" width="2" height="42" fill="#121212" opacity="0.4"/>
+  <rect x="959" y="76" width="4" height="58" fill="#121212" opacity="0.9"/>
+  <text x="40" y="204" font-size="14" fill="#121212" font-weight="700" letter-spacing="1.5">Пишу код. Создаю проекты. Изучаю технологии.</text>
+  <text x="496.4" y="204" font-size="11" fill="#5c5c57" letter-spacing="1.2"> / KASIF CODING</text>
+  <text x="40" y="228" font-size="10" fill="#96968f" letter-spacing="2">С 2025</text>
+  <text x="964" y="228" font-size="11" fill="#5c5c57" text-anchor="end" letter-spacing="1.5">@axshuri</text>
+</svg>
