@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="424" viewBox="0 0 1000 424" role="img" aria-label="Repository statistics" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono','Liberation Mono',Consolas,Menlo,'Vazirmatn',Tahoma,'Noto Sans Arabic','DejaVu Sans',monospace,sans-serif">
+  <title>Repository statistics</title>
+  <desc>Repository totals and repositories grouped by primary language.</desc>
+  <rect x="0" y="0" width="1000" height="424" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="999" height="423" fill="none" stroke="#30363D" stroke-width="1"/>
+  <text x="36" y="40" font-size="14" fill="#E6EDF3" font-weight="700" letter-spacing="2.5">REPOSITORIES / РЕПОЗИТОРИИ</text>
+  <text x="964" y="40" font-size="13" fill="#9198A1" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">مخازن</text>
+  <line x1="36" y1="56" x2="964" y2="56" stroke="#30363D" stroke-width="1"/>
+  <rect x="36" y="72" width="223" height="84" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="46" y="92" font-size="9" fill="#6E7681" letter-spacing="1">01</text>
+  <text x="68" y="92" font-size="8.2" fill="#9198A1">REPOSITORIES · РЕПОЗИТОРИИ · مخازن</text>
+  <text x="46" y="138" font-size="28" fill="#E6EDF3" font-weight="800">19</text>
+  <rect x="271" y="72" width="223" height="84" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="281" y="92" font-size="9" fill="#6E7681" letter-spacing="1">02</text>
+  <text x="303" y="92" font-size="8.2" fill="#9198A1">STARS · ЗВЁЗДЫ · ستاره‌ها</text>
+  <text x="281" y="138" font-size="28" fill="#E6EDF3" font-weight="800">4</text>
+  <rect x="506" y="72" width="223" height="84" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="516" y="92" font-size="9" fill="#6E7681" letter-spacing="1">03</text>
+  <text x="538" y="92" font-size="8.2" fill="#9198A1">FORKS · ФОРКИ · انشعاب‌ها</text>
+  <text x="516" y="138" font-size="28" fill="#E6EDF3" font-weight="800">0</text>
+  <rect x="741" y="72" width="223" height="84" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="751" y="92" font-size="9" fill="#6E7681" letter-spacing="1">04</text>
+  <text x="773" y="92" font-size="8.2" fill="#9198A1">UPDATED 30D · ОБНОВЛЕНО 30Д · به‌روزرسانی</text>
+  <text x="751" y="138" font-size="28" fill="#E6EDF3" font-weight="800">0</text>
+  <line x1="36" y1="180" x2="964" y2="180" stroke="#30363D" stroke-width="1"/>
+  <text x="36" y="202" font-size="11" fill="#9198A1" font-weight="600" letter-spacing="2">BY LANGUAGE / ПО ЯЗЫКАМ</text>
+  <text x="964" y="202" font-size="11" fill="#6E7681" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">بر اساس زبان</text>
+  <rect x="36" y="218" width="10" height="10" fill="#F85149"/>
+  <text x="54" y="228" font-size="12" fill="#E6EDF3" font-weight="700">C#</text>
+  <text x="964" y="228" font-size="12" fill="#E6EDF3" font-weight="700" text-anchor="end">5</text>
+  <rect x="190" y="236" width="620" height="7" fill="#161B22"/>
+  <rect x="190" y="236" width="620" height="7" fill="#F85149"/>
+  <rect x="36" y="252" width="10" height="10" fill="#3FB950"/>
+  <text x="54" y="262" font-size="12" fill="#E6EDF3" font-weight="700">JavaScript</text>
+  <text x="964" y="262" font-size="12" fill="#E6EDF3" font-weight="700" text-anchor="end">4</text>
+  <rect x="190" y="270" width="620" height="7" fill="#161B22"/>
+  <rect x="190" y="270" width="496" height="7" fill="#3FB950"/>
+  <rect x="36" y="286" width="10" height="10" fill="#2F81F7"/>
+  <text x="54" y="296" font-size="12" fill="#E6EDF3" font-weight="700">TypeScript</text>
+  <text x="964" y="296" font-size="12" fill="#E6EDF3" font-weight="700" text-anchor="end">4</text>
+  <rect x="190" y="304" width="620" height="7" fill="#161B22"/>
+  <rect x="190" y="304" width="496" height="7" fill="#2F81F7"/>
+  <rect x="36" y="320" width="10" height="10" fill="#A371F7"/>
+  <text x="54" y="330" font-size="12" fill="#E6EDF3" font-weight="700">PHP</text>
+  <text x="964" y="330" font-size="12" fill="#E6EDF3" font-weight="700" text-anchor="end">3</text>
+  <rect x="190" y="338" width="620" height="7" fill="#161B22"/>
+  <rect x="190" y="338" width="372" height="7" fill="#A371F7"/>
+  <rect x="36" y="354" width="10" height="10" fill="#D29922"/>
+  <text x="54" y="364" font-size="12" fill="#E6EDF3" font-weight="700">HTML</text>
+  <text x="964" y="364" font-size="12" fill="#E6EDF3" font-weight="700" text-anchor="end">1</text>
+  <rect x="190" y="372" width="620" height="7" fill="#161B22"/>
+  <rect x="190" y="372" width="124" height="7" fill="#D29922"/>
+  <rect x="36" y="388" width="10" height="10" fill="#9198A1"/>
+  <text x="54" y="398" font-size="12" fill="#E6EDF3" font-weight="700">Python</text>
+  <text x="964" y="398" font-size="12" fill="#E6EDF3" font-weight="700" text-anchor="end">1</text>
+  <rect x="190" y="406" width="620" height="7" fill="#161B22"/>
+  <rect x="190" y="406" width="124" height="7" fill="#9198A1"/>
+</svg>

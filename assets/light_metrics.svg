@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="292" viewBox="0 0 1000 292" role="img" aria-label="Coding metrics" font-family="'JetBrains Mono','IBM Plex Mono','DejaVu Sans Mono','Liberation Mono',Consolas,Menlo,'Vazirmatn',Tahoma,'Noto Sans Arabic','DejaVu Sans',monospace,sans-serif">
+  <title>Coding metrics</title>
+  <desc>Active days, streaks, best day, counted files, and average contributions per active day.</desc>
+  <rect x="0" y="0" width="1000" height="292" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="999" height="291" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="36" y="40" font-size="14" fill="#1F2328" font-weight="700" letter-spacing="2.5">METRICS / МЕТРИКИ</text>
+  <text x="964" y="40" font-size="13" fill="#656D76" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">شاخص‌ها</text>
+  <line x1="36" y1="56" x2="964" y2="56" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="36" y="72" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="48" y="92" font-size="9" fill="#6E7781" letter-spacing="1">01</text>
+  <text x="70" y="92" font-size="9" fill="#656D76">ACTIVE DAYS · АКТИВНЫЕ ДНИ · روزهای فعال</text>
+  <text x="48" y="140" font-size="30" fill="#1F2328" font-weight="800">46</text>
+  <rect x="350" y="72" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="362" y="92" font-size="9" fill="#6E7781" letter-spacing="1">02</text>
+  <text x="384" y="92" font-size="9" fill="#656D76">LONGEST STREAK · ЛУЧШАЯ СЕРИЯ · بهترین سری</text>
+  <text x="362" y="140" font-size="30" fill="#1F2328" font-weight="800">9</text>
+  <rect x="664" y="72" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="676" y="92" font-size="9" fill="#6E7781" letter-spacing="1">03</text>
+  <text x="698" y="92" font-size="9" fill="#656D76">CURRENT STREAK · ТЕКУЩАЯ СЕРИЯ · سری فعلی</text>
+  <text x="676" y="140" font-size="30" fill="#1F2328" font-weight="800">1</text>
+  <rect x="36" y="172" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="48" y="192" font-size="9" fill="#6E7781" letter-spacing="1">04</text>
+  <text x="70" y="192" font-size="9" fill="#656D76">BEST DAY · ЛУЧШИЙ ДЕНЬ · بهترین روز</text>
+  <text x="48" y="240" font-size="30" fill="#1F2328" font-weight="800">15</text>
+  <text x="324" y="240" font-size="10" fill="#6E7781" text-anchor="end">2026-09-04</text>
+  <rect x="350" y="172" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="362" y="192" font-size="9" fill="#6E7781" letter-spacing="1">05</text>
+  <text x="384" y="192" font-size="9" fill="#656D76">FILES COUNTED · ФАЙЛОВ · فایل‌ها</text>
+  <text x="362" y="240" font-size="30" fill="#1F2328" font-weight="800">704</text>
+  <rect x="664" y="172" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="676" y="192" font-size="9" fill="#6E7781" letter-spacing="1">06</text>
+  <text x="698" y="192" font-size="9" fill="#656D76">AVG / ACTIVE DAY · СРЕДНЕЕ В ДЕНЬ · میانگین</text>
+  <text x="676" y="240" font-size="30" fill="#1F2328" font-weight="800">3.3</text>
+  <text x="36" y="276" font-size="9" fill="#6E7781">DATA · ДАННЫЕ · 2026-09-10</text>
+  <text x="964" y="276" font-size="9" fill="#6E7781" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">داده</text>
+</svg>

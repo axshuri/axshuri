@@ -2,162 +2,34 @@
   "username": "axshuri",
   "display_name": "ARshi",
   "full_name": "Arshia Sabzevari",
-  "tagline": "Kasif Coding — کثیف کدزن",
   "brand": "Kasif Coding",
   "brand_fa": "کثیف کدزن",
-  "tagline_ru": "Пишу код. Создаю проекты. Изучаю технологии.",
-  "tagline_alt_ru": "Код — это инструмент. Создание — это цель.",
-  "location": "Iran",
   "profile_url": "https://github.com/axshuri",
-  "bio": {
-    "en": "Independent developer. I build small, practical tools — Persian-first interfaces, self-hosted services and local-first apps — and learn by making them.",
-    "ru": "Независимый разработчик. Делаю небольшие прикладные инструменты — интерфейсы на персидском языке, self-hosted-сервисы и local-first приложения — и учусь, создавая их."
-  },
-  "about": {
-    "en": {
-      "text": "I work alone and learn by building. I prefer small, complete tools over large unfinished platforms: software that runs on my own machine or network, respects the Persian language and RTL layout, and stays readable after the first version.",
-      "interests": [
-        {
-          "title": "Software development",
-          "text": "building tools from the interface to the data layer."
-        },
-        {
-          "title": "Computer science",
-          "text": "algorithms, systems, and the ideas behind everyday software."
-        },
-        {
-          "title": "Gaming and technology",
-          "text": "game tools, trackers, and experiments around games."
-        },
-        {
-          "title": "Open source",
-          "text": "public repositories and tools that others can self-host."
-        },
-        {
-          "title": "Learning and experimentation",
-          "text": "new stacks, honest rewrites, and sharing the result."
-        }
-      ],
-      "focus_title": "What I keep coming back to",
-      "focus": [
-        {
-          "title": "Persian-first interfaces",
-          "text": "RTL layout and Persian typography come first, not as a later patch."
-        },
-        {
-          "title": "Self-hosted and local-first",
-          "text": "data stays on my machine or network whenever it can."
-        },
-        {
-          "title": "Practical engineering",
-          "text": "small tools, tested ideas, and code that is easy to understand."
-        }
-      ]
-    },
-    "ru": {
-      "text": "Я работаю над проектами самостоятельно и учусь через практику. Мне ближе небольшие законченные инструменты, чем крупные незавершённые платформы: софт, который работает на моей машине или в локальной сети, учитывает персидский язык и RTL-вёрстку и остаётся читаемым после первой версии.",
-      "interests": [
-        {
-          "title": "Разработка ПО",
-          "text": "собираю инструменты целиком: от интерфейса до слоя данных."
-        },
-        {
-          "title": "Computer science",
-          "text": "алгоритмы, устройство систем и идеи, которые стоят за повседневными программами."
-        },
-        {
-          "title": "Игры и технологии",
-          "text": "игровые инструменты, трекеры и эксперименты вокруг игр."
-        },
-        {
-          "title": "Open source",
-          "text": "публичные репозитории и инструменты, которые можно развернуть у себя."
-        },
-        {
-          "title": "Обучение и эксперименты",
-          "text": "новые стеки, честные переписывания и открытые результаты."
-        }
-      ],
-      "focus_title": "Что для меня важно",
-      "focus": [
-        {
-          "title": "Персидский язык в первую очередь",
-          "text": "RTL-вёрстка и персидская типографика закладываются в основу, а не добавляются потом."
-        },
-        {
-          "title": "Self-hosted и local-first",
-          "text": "данные остаются на моей машине или в локальной сети, когда это возможно."
-        },
-        {
-          "title": "Практическая инженерия",
-          "text": "небольшие инструменты, проверенные идеи и код, который легко понять."
-        }
-      ]
-    }
-  },
-  "technologies": {
-    "note": {
-      "en": "Only languages and dependencies that appear in my public repositories.",
-      "ru": "Только языки и зависимости, которые встречаются в моих публичных репозиториях."
-    },
-    "groups": [
-      {
-        "en": "Languages",
-        "ru": "Языки",
-        "items": ["TypeScript", "C#", "JavaScript", "Python", "PHP", "HTML", "CSS", "Shell"]
-      },
-      {
-        "en": "Frameworks & libraries",
-        "ru": "Фреймворки и библиотеки",
-        "items": ["Next.js", "React", "Prisma", "Zustand", "Socket.IO", ".NET", "Spectre.Console"]
-      },
-      {
-        "en": "Tools & runtime",
-        "ru": "Инструменты и среда",
-        "items": ["Node.js", "SQLite", "FFmpeg", "Git", "Linux"]
-      }
-    ]
-  },
+  "about_me": "",
   "featured_projects": [
     {
       "name": "Pord",
       "repo": "axshuri/Pord",
       "url": "https://github.com/axshuri/Pord",
-      "stack": ["TypeScript", "Next.js", "React", "IndexedDB"],
-      "description": {
-        "en": "Persian-first, block-based document editor with an A4 page preview, RTL support, and PDF and Word export. Documents are saved locally in the browser with IndexedDB.",
-        "ru": "Редактор документов на персидском языке: блочная структура, предпросмотр страницы A4, поддержка RTL, экспорт в PDF и Word. Текст сохраняется локально в браузере через IndexedDB."
-      }
+      "stack": ["TypeScript", "Next.js", "React", "IndexedDB"]
     },
     {
       "name": "MewoTube",
       "repo": "axshuri/MewoTube",
       "url": "https://github.com/axshuri/MewoTube",
-      "stack": ["TypeScript", "Next.js", "Prisma", "SQLite", "FFmpeg"],
-      "description": {
-        "en": "Self-hosted media library for personal video: automatic metadata fetching, FFmpeg thumbnails, subtitles, playlists, and watch history.",
-        "ru": "Self-hosted медиатека для личных видео: автоматический сбор метаданных, генерация превью через FFmpeg, субтитры, плейлисты и история просмотра."
-      }
+      "stack": ["TypeScript", "Next.js", "Prisma", "SQLite", "FFmpeg"]
     },
     {
       "name": "FileVault",
       "repo": "axshuri/FileVault",
       "url": "https://github.com/axshuri/FileVault",
-      "stack": ["TypeScript", "Next.js", "Prisma", "SQLite", "Socket.IO"],
-      "description": {
-        "en": "Self-hosted file manager with chunked uploads, pause and resume, image thumbnails, and real-time upload notifications over WebSockets.",
-        "ru": "Self-hosted хранилище файлов: загрузка частями с паузой и возобновлением, автоматические превью изображений и уведомления в реальном времени через WebSocket."
-      }
+      "stack": ["TypeScript", "Next.js", "Prisma", "SQLite", "Socket.IO"]
     },
     {
       "name": "VNBookR",
       "repo": "axshuri/VNBookR",
       "url": "https://github.com/axshuri/VNBookR",
-      "stack": ["TypeScript", "Next.js", "React", "Zustand"],
-      "description": {
-        "en": "Visual-novel-style reading app for PDF, EPUB, DOCX, and TXT books, with a typewriter text effect and several interface layouts.",
-        "ru": "Приложение для чтения книг в стиле визуальных новелл: импорт PDF, EPUB, DOCX и TXT, текст с эффектом печатной машинки и несколько вариантов интерфейса."
-      }
+      "stack": ["TypeScript", "Next.js", "React", "Zustand"]
     }
   ],
   "additional_repositories": [
@@ -165,58 +37,19 @@
       "name": "Cs2Shop",
       "repo": "axshuri/Cs2Shop",
       "url": "https://github.com/axshuri/Cs2Shop",
-      "language": "PHP",
-      "description": {
-        "en": "PHP storefront with an admin panel for products, stock, orders and reviews.",
-        "ru": "Магазин на PHP с админ-панелью: товары, склад, заказы и отзывы."
-      }
+      "stack": ["PHP"]
     },
     {
       "name": "gitmit",
       "repo": "axshuri/gitmit",
       "url": "https://github.com/axshuri/gitmit",
-      "language": "PHP",
-      "description": {
-        "en": "Local file deploy hub: stage files by drag and drop, review the diff, then deploy to a target folder.",
-        "ru": "Локальный хаб для деплоя файлов: перетащите файлы, проверьте diff и выгрузите их в целевую папку."
-      }
+      "stack": ["PHP"]
     },
     {
       "name": "counter-tournament",
       "repo": "axshuri/counter-tournament",
       "url": "https://github.com/axshuri/counter-tournament",
-      "language": "HTML",
-      "description": {
-        "en": "Single-page RTL tournament page for Counter-Strike matches.",
-        "ru": "Одностраничная RTL-страница турнира по Counter-Strike."
-      }
-    }
-  ],
-  "socials": [
-    {
-      "platform": "GitHub",
-      "url": "https://github.com/axshuri",
-      "label": "github.com/axshuri"
-    },
-    {
-      "platform": "Website",
-      "url": "https://axshuri.ir",
-      "label": "axshuri.ir"
-    },
-    {
-      "platform": "Telegram",
-      "url": "",
-      "label": ""
-    },
-    {
-      "platform": "VK",
-      "url": "",
-      "label": ""
-    },
-    {
-      "platform": "Yandex",
-      "url": "",
-      "label": ""
+      "stack": ["HTML"]
     }
   ],
   "theme": {
@@ -238,7 +71,9 @@
     }
   },
   "update_frequency": {
-    "cron": "23 4 * * *",
-    "note": "Keep this value in sync with .github/workflows/update-profile.yml"
+    "light": "*/30 * * * *",
+    "analytics": "17 */6 * * *",
+    "full": "23 4 * * *",
+    "note": "Keep these values in sync with .github/workflows/update-profile.yml"
   }
 }

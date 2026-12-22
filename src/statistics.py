@@ -269,6 +269,8 @@ def fetch_languages(
     repositories: list[dict[str, Any]],
     cache: dict[str, Any],
     cache_path: Any,
+    *,
+    force: bool = False,
 ) -> tuple[dict[str, dict[str, int]], bool]:
     """Fetch byte counts per language, caching results by repository push time."""
     cache_languages = cache.setdefault("languages", {})
@@ -286,7 +288,7 @@ def fetch_languages(
         pushed_at = repo.get("pushed_at") or ""
         current.add(full_name)
         entry = cache_languages.get(full_name)
-        cached = entry if isinstance(entry, dict) and entry.get("pushed_at") == pushed_at and isinstance(entry.get("data"), dict) else None
+        cached = entry if not force and isinstance(entry, dict) and entry.get("pushed_at") == pushed_at and isinstance(entry.get("data"), dict) else None
 
         if cached is not None:
             if cached["data"]:
@@ -389,6 +391,8 @@ def compute_loc(
     cache: dict[str, Any],
     cache_path: Any,
     settings: dict[str, Any],
+    *,
+    force: bool = False,
 ) -> dict[str, Any]:
     """Measure lines of code per repository, reusing cached values when possible."""
     max_archive = int(settings.get("max_archive_bytes", 60 * 1024 * 1024))
@@ -412,7 +416,8 @@ def compute_loc(
         pushed_at = repo.get("pushed_at") or ""
 
         if (
-            isinstance(entry, dict)
+            not force
+            and isinstance(entry, dict)
             and entry.get("pushed_at") == pushed_at
             and isinstance(entry.get("loc"), int)
         ):
@@ -662,8 +667,9 @@ def collect_statistics(
     api_cache_path: Any = None,
     now: datetime | None = None,
     skip_loc: bool = False,
+    refresh: bool = False,
 ) -> dict[str, Any]:
-    """Collect every statistic needed by the SVG cards and README files."""
+    """Collect every statistic needed by the SVG cards and the README."""
     now = now or datetime.now(timezone.utc)
     login = str(config["username"])
     settings = config.get("statistics") or {}
@@ -680,17 +686,41 @@ def collect_statistics(
     api_cache = read_json(api_cache_path, {"version": 1, "languages": {}})
     if not isinstance(api_cache, dict) or api_cache.get("version") != 1:
         api_cache = {"version": 1, "languages": {}}
-    repo_languages, languages_complete = fetch_languages(client, repositories, api_cache, api_cache_path)
+    repo_languages, languages_complete = fetch_languages(client, repositories, api_cache, api_cache_path, force=refresh)
     language_stats = analyze_languages(repo_languages, top_n=int(settings.get("top_languages", 8)))
 
+    loc_cache = read_json(cache_path, {"version": 1, "repos": {}})
+    if not isinstance(loc_cache, dict) or loc_cache.get("version") != 1:
+        loc_cache = {"version": 1, "repos": {}}
+
     if skip_loc:
-        _LOG.warning("LOC measurement skipped (--skip-loc).")
-        loc = {"total": None, "files": None, "measured_repos": 0, "total_repos": len(repositories), "cached_repos": 0, "downloaded_repos": 0, "complete": False}
+        # Light mode: reuse cached LOC values for the current repositories.
+        _LOG.info("Light mode: LOC is read from the local cache only.")
+        cached_repos = loc_cache.get("repos") if isinstance(loc_cache.get("repos"), dict) else {}
+        total = 0
+        files_total = 0
+        measured = 0
+        for repo in repositories:
+            entry = cached_repos.get(repo["full_name"])
+            if (
+                isinstance(entry, dict)
+                and entry.get("pushed_at") == (repo.get("pushed_at") or "")
+                and isinstance(entry.get("loc"), int)
+            ):
+                total += entry["loc"]
+                files_total += int(entry.get("files") or 0)
+                measured += 1
+        loc = {
+            "total": total if measured else None,
+            "files": files_total if measured else None,
+            "measured_repos": measured,
+            "total_repos": len(repositories),
+            "cached_repos": measured,
+            "downloaded_repos": 0,
+            "complete": measured == len(repositories),
+        }
     else:
-        cache = read_json(cache_path, {"version": 1, "repos": {}})
-        if not isinstance(cache, dict) or cache.get("version") != 1:
-            cache = {"version": 1, "repos": {}}
-        loc = compute_loc(client, repositories, cache, cache_path, settings.get("loc") or {})
+        loc = compute_loc(client, repositories, loc_cache, cache_path, settings.get("loc") or {}, force=refresh)
 
     calendar = fetch_contributions(client, login, now)
     contribution_summary = summarize_calendar(calendar)
@@ -757,6 +787,8 @@ def collect_statistics(
                 "description": repo["description"],
                 "language": repo["language"],
                 "stars": repo["stars"],
+                "forks": repo["forks"],
+                "size": repo["size"],
                 "pushed_at": repo["pushed_at"],
             }
             for repo in repositories

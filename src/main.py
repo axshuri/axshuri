@@ -1,10 +1,16 @@
-"""Entry point: collect GitHub data, write SVG assets and README files.
+"""Entry point: collect GitHub data, write SVG dashboard cards and README.md.
 
 Usage:
-    python -m src.main [--verbose] [--skip-loc] [--config config.json]
+    python -m src.main [--verbose] [--mode full|analytics|light] [--config config.json]
+
+Modes:
+    light      Account and repository data plus cached analytics (every 30 min).
+    analytics  Everything, with LOC and languages refreshed for changed repositories.
+    full       Full historical recalculation: ignores LOC and language caches.
 
 The script only writes files whose content actually changed, so an automated
-run with identical data produces no diff.
+run with identical data produces no diff. Generated assets are built in memory
+first; a failed run leaves the last valid assets untouched.
 """
 
 from __future__ import annotations
@@ -24,21 +30,28 @@ if __package__ in (None, ""):
 from . import readme_builder, svg_generator  # noqa: E402
 from .github_api import GitHubClient, GitHubError  # noqa: E402
 from .statistics import collect_statistics  # noqa: E402
-from .util import write_json_if_changed, write_text_if_changed  # noqa: E402
+from .util import read_json, write_json_if_changed, write_text_if_changed  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 LOC_CACHE_PATH = Path("assets/data/loc_cache.json")
 API_CACHE_PATH = Path("assets/data/api_cache.json")
 STATS_JSON_PATH = Path("assets/data/stats.json")
+SYNC_PATH = Path("assets/data/sync.json")
 
 _LOG = logging.getLogger("profile")
 
 
 def _parse_args(argv: list[str] | None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Update the GitHub profile README, SVG cards, and statistics.")
+    parser = argparse.ArgumentParser(description="Update the GitHub profile graphics, statistics, and README.")
     parser.add_argument("--config", default=str(ROOT / "config.json"), help="Path to config.json (default: %(default)s)")
     parser.add_argument("--verbose", action="store_true", help="Enable debug logging")
-    parser.add_argument("--skip-loc", action="store_true", help="Skip archive downloads and line counting")
+    parser.add_argument(
+        "--mode",
+        choices=("full", "analytics", "light"),
+        default="analytics",
+        help="Update depth (default: %(default)s)",
+    )
+    parser.add_argument("--skip-loc", action="store_true", help="Read LOC from cache only (same as --mode light)")
     return parser.parse_args(argv)
 
 
@@ -51,10 +64,29 @@ def _load_config(path: Path) -> dict:
         raise SystemExit(f"Config file is not valid JSON ({path}): {error}")
     if not isinstance(config, dict):
         raise SystemExit("Config file must contain a JSON object.")
-    for key in ("username", "display_name", "bio", "about", "technologies", "featured_projects"):
+    for key in ("username", "display_name", "featured_projects"):
         if key not in config:
             raise SystemExit(f"Config is missing the required key: {key}")
     return config
+
+
+def _write_sync(now: datetime, mode: str, *, status: str, changed: list[str], error: str | None = None) -> None:
+    """Record the last successful synchronization in a local, untracked state file."""
+    path = ROOT / SYNC_PATH
+    previous = read_json(path, {}) if path.exists() else {}
+    if not isinstance(previous, dict):
+        previous = {}
+    state = dict(previous)
+    state["last_attempt"] = now.isoformat(timespec="seconds")
+    state["last_mode"] = mode
+    state["status"] = status
+    if status == "success":
+        state["last_success"] = now.isoformat(timespec="seconds")
+        state["files_updated"] = changed
+        state.pop("error", None)
+    elif error:
+        state["error"] = error
+    write_json_if_changed(path, state)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -63,6 +95,11 @@ def main(argv: list[str] | None = None) -> int:
         level=logging.DEBUG if args.verbose else logging.INFO,
         format="%(levelname)-7s %(name)s: %(message)s",
     )
+
+    mode = "light" if args.skip_loc else args.mode
+    skip_loc = mode == "light"
+    refresh = mode == "full"
+    _LOG.info("Update mode: %s", mode)
 
     config = _load_config(Path(args.config))
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or None
@@ -81,24 +118,28 @@ def main(argv: list[str] | None = None) -> int:
             cache_path=ROOT / LOC_CACHE_PATH,
             api_cache_path=ROOT / API_CACHE_PATH,
             now=now,
-            skip_loc=args.skip_loc,
+            skip_loc=skip_loc,
+            refresh=refresh,
         )
     except GitHubError as error:
         _LOG.error("Statistics collection failed: %s", error)
+        _write_sync(now, mode, status="failed", changed=[], error=str(error))
         return 1
     except (KeyError, TypeError, ValueError) as error:
         _LOG.error("Statistics collection failed: %s", error)
         if args.verbose:
             _LOG.exception("Details")
+        _write_sync(now, mode, status="failed", changed=[], error=str(error))
         return 1
 
     try:
         assets = svg_generator.generate_assets(config, stats)
-        readmes = readme_builder.build_readmes(config, stats)
+        readme = readme_builder.build_readme(config, stats)
     except (KeyError, TypeError, ValueError) as error:
         _LOG.error("Rendering failed: %s", error)
         if args.verbose:
             _LOG.exception("Details")
+        _write_sync(now, mode, status="failed", changed=[], error=str(error))
         return 1
 
     changed: list[str] = []
@@ -109,10 +150,11 @@ def main(argv: list[str] | None = None) -> int:
     if write_json_if_changed(ROOT / STATS_JSON_PATH, stats):
         changed.append(str(STATS_JSON_PATH))
         _LOG.info("wrote %s", STATS_JSON_PATH)
-    for name, content in readmes.items():
-        if write_text_if_changed(ROOT / name, content):
-            changed.append(name)
-            _LOG.info("wrote %s", name)
+    if write_text_if_changed(ROOT / "README.md", readme):
+        changed.append("README.md")
+        _LOG.info("wrote README.md")
+
+    _write_sync(now, mode, status="success", changed=changed)
 
     metrics = stats["metrics"]
     _LOG.info(
@@ -129,6 +171,7 @@ def main(argv: list[str] | None = None) -> int:
         _LOG.info("%d file(s) updated: %s", len(changed), ", ".join(changed))
     else:
         _LOG.info("No file changes. Everything is already up to date.")
+    _LOG.info("Last successful sync: %s", now.isoformat(timespec="seconds"))
     return 0
 
 

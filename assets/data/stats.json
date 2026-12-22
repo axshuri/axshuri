@@ -1,12 +1,12 @@
 {
   "activity": {
     "contributions": {
-      "active_days": 45,
+      "active_days": 46,
       "best_day": {
         "count": 15,
         "date": "2026-09-04"
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "days": [
         {
           "count": 0,
@@ -1839,16 +1839,16 @@
           "level": 0
         },
         {
-          "count": 0,
+          "count": 1,
           "date": "2026-12-22",
-          "level": 0
+          "level": 1
         }
       ],
       "from": "2025-12-23",
       "longest_streak": 9,
       "source": "public_page",
       "to": "2026-12-22",
-      "total": 150
+      "total": 151
     },
     "latest_commits": [
       {
@@ -1963,11 +1963,11 @@
     "total_repos": 18
   },
   "metrics": {
-    "active_days": 45,
+    "active_days": 46,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 135,
-    "contributions": 150,
+    "commits": 136,
+    "contributions": 151,
     "files_counted": 704,
     "followers": 3,
     "language_stats_complete": true,
@@ -1995,164 +1995,200 @@
   "repositories": [
     {
       "description": "Windows LAN Networking Automation Agent",
+      "forks": 0,
       "full_name": "axshuri/Nanaininai",
       "html_url": "https://github.com/axshuri/Nanaininai",
       "language": "C#",
       "name": "Nanaininai",
       "pushed_at": "2026-09-10T13:26:18Z",
+      "size": 109,
       "stars": 0
     },
     {
       "description": "Little CS2 Tracker that you could Grab and use in your web",
+      "forks": 0,
       "full_name": "axshuri/CS2Tracker",
       "html_url": "https://github.com/axshuri/CS2Tracker",
       "language": "JavaScript",
       "name": "CS2Tracker",
       "pushed_at": "2026-09-04T17:01:46Z",
+      "size": 69,
       "stars": 0
     },
     {
       "description": "My Personal Portfolio Open Source",
+      "forks": 0,
       "full_name": "axshuri/MyWebsite",
       "html_url": "https://github.com/axshuri/MyWebsite",
       "language": "JavaScript",
       "name": "MyWebsite",
       "pushed_at": "2026-09-04T14:38:18Z",
+      "size": 26,
       "stars": 0
     },
     {
       "description": "A terminal app that lists everything in your Ubuntu/Debian start menu — apt, Snap and Flatpak — and removes exactly what you pick, safely.",
+      "forks": 0,
       "full_name": "axshuri/AppRemover",
       "html_url": "https://github.com/axshuri/AppRemover",
       "language": "Python",
       "name": "AppRemover",
       "pushed_at": "2026-09-04T12:03:41Z",
+      "size": 55,
       "stars": 0
     },
     {
       "description": "A TUI tool to detect, bypass, and disable NetSupport School/Manager — with watchdog services, hotkey support, lock screen bypass, registry/INI editors, and service spoofing.",
+      "forks": 0,
       "full_name": "axshuri/NetSupport-School-Bypass",
       "html_url": "https://github.com/axshuri/NetSupport-School-Bypass",
       "language": "C#",
       "name": "NetSupport-School-Bypass",
       "pushed_at": "2026-08-31T09:02:06Z",
+      "size": 50,
       "stars": 4
     },
     {
       "description": " A retro-styled terminal radio player for Windows. A keyboard-first TUI (Spectre.Console) that plays internet radio streams (Icecast/Shoutcast) via LibVLC",
+      "forks": 0,
       "full_name": "axshuri/Axplayer",
       "html_url": "https://github.com/axshuri/Axplayer",
       "language": "C#",
       "name": "Axplayer",
       "pushed_at": "2026-08-28T21:17:46Z",
+      "size": 68,
       "stars": 0
     },
     {
       "description": "Block-based Persian document editor with A4 preview, RTL support, auto-save, and PDF/Word export.",
+      "forks": 0,
       "full_name": "axshuri/Pord",
       "html_url": "https://github.com/axshuri/Pord",
       "language": "TypeScript",
       "name": "Pord",
       "pushed_at": "2026-08-28T09:58:07Z",
+      "size": 531,
       "stars": 0
     },
     {
       "description": "Portable Windows toolkit for diagnosing and repairing USB restrictions, system issues, network problems, and security settings.",
+      "forks": 0,
       "full_name": "axshuri/HeavenlyCase",
       "html_url": "https://github.com/axshuri/HeavenlyCase",
       "language": "C#",
       "name": "HeavenlyCase",
       "pushed_at": "2026-08-27T19:46:39Z",
+      "size": 31226,
       "stars": 0
     },
     {
       "description": "Self-hosted file upload and gallery with resumable chunked uploads, thumbnails, WebSockets, and PWA support.",
+      "forks": 0,
       "full_name": "axshuri/FileVault",
       "html_url": "https://github.com/axshuri/FileVault",
       "language": "TypeScript",
       "name": "FileVault",
       "pushed_at": "2026-08-27T15:13:15Z",
+      "size": 278,
       "stars": 0
     },
     {
       "description": "Portable Windows toolkit for diagnosing and repairing USB restrictions, system issues, network problems, and security settings.",
+      "forks": 0,
       "full_name": "axshuri/Heavenly-Keys",
       "html_url": "https://github.com/axshuri/Heavenly-Keys",
       "language": "C#",
       "name": "Heavenly-Keys",
       "pushed_at": "2026-08-27T15:12:17Z",
+      "size": 93,
       "stars": 0
     },
     {
       "description": "Self-hosted local video streaming platform with automatic metadata, thumbnails, subtitles, playlists, history, and recommendations.",
+      "forks": 0,
       "full_name": "axshuri/MewoTube",
       "html_url": "https://github.com/axshuri/MewoTube",
       "language": "TypeScript",
       "name": "MewoTube",
       "pushed_at": "2026-08-27T15:11:18Z",
+      "size": 392,
       "stars": 0
     },
     {
       "description": "Visual Novel-style reader that transforms PDF, TXT, DOCX, and EPUB books into immersive interactive reading experiences.",
+      "forks": 0,
       "full_name": "axshuri/VNBookR",
       "html_url": "https://github.com/axshuri/VNBookR",
       "language": "TypeScript",
       "name": "VNBookR",
       "pushed_at": "2026-08-27T15:09:41Z",
+      "size": 214,
       "stars": 0
     },
     {
       "description": "Portable, installation-free LAN file sharing server with browser access, authentication, real-time updates, and storage management.",
+      "forks": 0,
       "full_name": "axshuri/LAN-FileHub",
       "html_url": "https://github.com/axshuri/LAN-FileHub",
       "language": "JavaScript",
       "name": "LAN-FileHub",
       "pushed_at": "2026-08-24T18:17:06Z",
+      "size": 10721,
       "stars": 0
     },
     {
       "description": "Self-hosted currency exchange and accounting system with live rates, transactions, ledgers, and financial reports.",
+      "forks": 0,
       "full_name": "axshuri/ExchangePro",
       "html_url": "https://github.com/axshuri/ExchangePro",
       "language": "PHP",
       "name": "ExchangePro",
       "pushed_at": "2026-08-12T18:13:15Z",
+      "size": 4714,
       "stars": 0
     },
     {
       "description": "AI-Powered Character Network Analysis of the Shahnameh",
+      "forks": 0,
       "full_name": "axshuri/ShahnamehNet",
       "html_url": "https://github.com/axshuri/ShahnamehNet",
       "language": "JavaScript",
       "name": "ShahnamehNet",
       "pushed_at": "2026-08-06T09:16:40Z",
+      "size": 4795,
       "stars": 0
     },
     {
       "description": null,
+      "forks": 0,
       "full_name": "axshuri/gitmit",
       "html_url": "https://github.com/axshuri/gitmit",
       "language": "PHP",
       "name": "gitmit",
       "pushed_at": "2026-06-18T16:59:42Z",
+      "size": 56,
       "stars": 0
     },
     {
       "description": null,
+      "forks": 0,
       "full_name": "axshuri/Cs2Shop",
       "html_url": "https://github.com/axshuri/Cs2Shop",
       "language": "PHP",
       "name": "Cs2Shop",
       "pushed_at": "2026-06-12T18:33:37Z",
+      "size": 1308,
       "stars": 0
     },
     {
       "description": null,
+      "forks": 0,
       "full_name": "axshuri/counter-tournament",
       "html_url": "https://github.com/axshuri/counter-tournament",
       "language": "HTML",
       "name": "counter-tournament",
       "pushed_at": "2025-09-20T11:56:03Z",
+      "size": 20,
       "stars": 0
     }
   ]
