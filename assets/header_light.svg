@@ -5,8 +5,8 @@
   <rect x="0" y="0" width="1000" height="150" fill="#FFFFFF"/>
   <rect x="0" y="0" width="4" height="150" fill="#0969DA"/>
   <rect x="0.5" y="0.5" width="999" height="149" fill="none" stroke="#D0D7DE" stroke-width="1"/>
-  <text x="36" y="32" font-size="10" fill="#656D76" font-weight="700" letter-spacing="2.5"></text>
-  <text x="964" y="33" font-size="12" fill="#656D76" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl"></text>
+  <text x="36" y="32" font-size="10" fill="#656D76" font-weight="700" letter-spacing="2.5">ASABZEVARI@MAIL.RU</text>
+  <text x="964" y="33" font-size="12" fill="#656D76" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">ارشیا سبزواری</text>
   <line x1="36" y1="46" x2="964" y2="46" stroke="#D0D7DE" stroke-width="1"/>
   <text x="36" y="112" font-size="62" fill="#1F2328" font-weight="800" letter-spacing="4">ARSHI</text>
   <text x="38" y="134" font-size="10" fill="#6E7781" letter-spacing="2.2">ARSHIA SABZEVARI</text>
