@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/header_light.svg">
-      <img src="assets/header_light.svg" width="100%" alt="ARshi — Kasif Coding — GitHub profile">
+      <img src="assets/header_light.svg" width="100%" alt="ARshi — ARshi — GitHub profile">
     </picture>
   </a>
 </p>

@@ -36,8 +36,8 @@
   <text x="770.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">OCT</text>
   <rect x="827.9999999999999" y="198" width="40" height="2" fill="#EAEEF2"/>
   <text x="848.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">NOV</text>
-  <rect x="905.3333333333333" y="198" width="40" height="2" fill="#0969DA"/>
-  <text x="925.3" y="192" font-size="9" fill="#656D76" text-anchor="middle">1</text>
+  <rect x="905.3333333333333" y="193" width="40" height="7" fill="#0969DA"/>
+  <text x="925.3" y="187" font-size="9" fill="#656D76" text-anchor="middle">4</text>
   <text x="925.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">DEC</text>
   <line x1="36" y1="200" x2="964" y2="200" stroke="#D0D7DE" stroke-width="1"/>
   <line x1="36" y1="234" x2="964" y2="234" stroke="#D0D7DE" stroke-width="1"/>

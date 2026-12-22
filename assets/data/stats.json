@@ -10,16 +10,6 @@
       "days": [
         {
           "count": 0,
-          "date": "2025-12-21",
-          "level": 0
-        },
-        {
-          "count": 0,
-          "date": "2025-12-22",
-          "level": 0
-        },
-        {
-          "count": 0,
           "date": "2025-12-23",
           "level": 0
         },
@@ -1839,16 +1829,16 @@
           "level": 0
         },
         {
-          "count": 1,
+          "count": 4,
           "date": "2026-12-22",
-          "level": 1
+          "level": 2
         }
       ],
       "from": "2025-12-23",
       "longest_streak": 9,
-      "source": "public_page",
+      "source": "graphql",
       "to": "2026-12-22",
-      "total": 151
+      "total": 154
     },
     "latest_commits": [
       {
@@ -1966,8 +1956,8 @@
     "active_days": 46,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 136,
-    "contributions": 151,
+    "commits": 138,
+    "contributions": 154,
     "files_counted": 704,
     "followers": 3,
     "language_stats_complete": true,
