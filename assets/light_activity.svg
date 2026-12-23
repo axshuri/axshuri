@@ -36,21 +36,21 @@
   <text x="770.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">OCT</text>
   <rect x="827.9999999999999" y="198" width="40" height="2" fill="#EAEEF2"/>
   <text x="848.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">NOV</text>
-  <rect x="905.3333333333333" y="185" width="40" height="15" fill="#0969DA"/>
-  <text x="925.3" y="179" font-size="9" fill="#656D76" text-anchor="middle">11</text>
+  <rect x="905.3333333333333" y="182" width="40" height="18" fill="#0969DA"/>
+  <text x="925.3" y="176" font-size="9" fill="#656D76" text-anchor="middle">13</text>
   <text x="925.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">DEC</text>
   <line x1="36" y1="200" x2="964" y2="200" stroke="#D0D7DE" stroke-width="1"/>
   <line x1="36" y1="234" x2="964" y2="234" stroke="#D0D7DE" stroke-width="1"/>
   <text x="36" y="258" font-size="11" fill="#656D76" font-weight="600" letter-spacing="2">LATEST COMMITS / ПОСЛЕДНИЕ КОММИТЫ</text>
   <text x="964" y="258" font-size="11" fill="#6E7781" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">آخرین کامیت‌ها</text>
   <text x="36" y="282" font-size="12" fill="#1F2328" font-weight="700">Nanaininai</text>
-  <text x="220" y="282" font-size="11" fill="#6E7781">8a46dd8</text>
+  <text x="220" y="282" font-size="11" fill="#6E7781">b1f8509</text>
   <text x="964" y="282" font-size="11" fill="#6E7781" text-anchor="end">2026-12-23</text>
   <text x="36" y="308" font-size="12" fill="#1F2328" font-weight="700">Nanaininai</text>
-  <text x="220" y="308" font-size="11" fill="#6E7781">1fc8cf3</text>
+  <text x="220" y="308" font-size="11" fill="#6E7781">988ba13</text>
   <text x="964" y="308" font-size="11" fill="#6E7781" text-anchor="end">2026-12-23</text>
   <text x="36" y="334" font-size="12" fill="#1F2328" font-weight="700">Nanaininai</text>
-  <text x="220" y="334" font-size="11" fill="#6E7781">52e5ada</text>
+  <text x="220" y="334" font-size="11" fill="#6E7781">8a46dd8</text>
   <text x="964" y="334" font-size="11" fill="#6E7781" text-anchor="end">2026-12-23</text>
   <text x="36" y="360" font-size="12" fill="#1F2328" font-weight="700">CS2Tracker</text>
   <text x="220" y="360" font-size="11" fill="#6E7781">fd399ce</text>

@@ -6,13 +6,6 @@
       },
       "pushed_at": "2026-09-04T12:03:41Z"
     },
-    "axshuri/Axplayer": {
-      "data": {
-        "Batchfile": 7420,
-        "C#": 140305
-      },
-      "pushed_at": "2026-08-28T21:17:46Z"
-    },
     "axshuri/CS2Tracker": {
       "data": {
         "CSS": 79640,
@@ -20,14 +13,6 @@
         "JavaScript": 92252
       },
       "pushed_at": "2026-09-04T17:01:46Z"
-    },
-    "axshuri/Cs2Shop": {
-      "data": {
-        "CSS": 35157,
-        "Hack": 240,
-        "PHP": 100664
-      },
-      "pushed_at": "2026-06-12T18:33:37Z"
     },
     "axshuri/ExchangePro": {
       "data": {
@@ -74,22 +59,6 @@
       },
       "pushed_at": "2026-08-24T18:17:06Z"
     },
-    "axshuri/MewoTube": {
-      "data": {
-        "CSS": 5946,
-        "JavaScript": 81,
-        "TypeScript": 367303
-      },
-      "pushed_at": "2026-08-27T15:11:18Z"
-    },
-    "axshuri/MyWebsite": {
-      "data": {
-        "CSS": 24997,
-        "HTML": 16602,
-        "JavaScript": 32242
-      },
-      "pushed_at": "2026-09-04T14:38:18Z"
-    },
     "axshuri/Nanaininai": {
       "data": {
         "C#": 255787,
@@ -97,7 +66,7 @@
         "Python": 23690,
         "Rust": 638445
       },
-      "pushed_at": "2026-12-23T11:19:39Z"
+      "pushed_at": "2026-12-23T11:48:21Z"
     },
     "axshuri/NetSupport-School-Bypass": {
       "data": {
@@ -124,28 +93,6 @@
         "TeX": 15460
       },
       "pushed_at": "2026-08-06T09:16:40Z"
-    },
-    "axshuri/VNBookR": {
-      "data": {
-        "CSS": 10319,
-        "JavaScript": 1713,
-        "TypeScript": 287316
-      },
-      "pushed_at": "2026-08-27T15:09:41Z"
-    },
-    "axshuri/counter-tournament": {
-      "data": {
-        "HTML": 27131
-      },
-      "pushed_at": "2025-09-20T11:56:03Z"
-    },
-    "axshuri/gitmit": {
-      "data": {
-        "CSS": 15676,
-        "JavaScript": 24676,
-        "PHP": 177354
-      },
-      "pushed_at": "2026-06-18T16:59:42Z"
     }
   },
   "version": 1

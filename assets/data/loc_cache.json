@@ -5,20 +5,10 @@
       "loc": 2916,
       "pushed_at": "2026-09-04T12:03:41Z"
     },
-    "axshuri/Axplayer": {
-      "files": 20,
-      "loc": 3326,
-      "pushed_at": "2026-08-28T21:17:46Z"
-    },
     "axshuri/CS2Tracker": {
       "files": 13,
       "loc": 3212,
       "pushed_at": "2026-09-04T17:01:46Z"
-    },
-    "axshuri/Cs2Shop": {
-      "files": 25,
-      "loc": 3628,
-      "pushed_at": "2026-06-12T18:33:37Z"
     },
     "axshuri/ExchangePro": {
       "files": 159,
@@ -45,20 +35,10 @@
       "loc": 3502,
       "pushed_at": "2026-08-24T18:17:06Z"
     },
-    "axshuri/MewoTube": {
-      "files": 83,
-      "loc": 9573,
-      "pushed_at": "2026-08-27T15:11:18Z"
-    },
-    "axshuri/MyWebsite": {
-      "files": 6,
-      "loc": 1098,
-      "pushed_at": "2026-09-04T14:38:18Z"
-    },
     "axshuri/Nanaininai": {
       "files": 101,
       "loc": 23012,
-      "pushed_at": "2026-12-23T11:19:39Z"
+      "pushed_at": "2026-12-23T11:48:21Z"
     },
     "axshuri/NetSupport-School-Bypass": {
       "files": 13,
@@ -74,21 +54,6 @@
       "files": 41,
       "loc": 46396,
       "pushed_at": "2026-08-06T09:16:40Z"
-    },
-    "axshuri/VNBookR": {
-      "files": 71,
-      "loc": 9109,
-      "pushed_at": "2026-08-27T15:09:41Z"
-    },
-    "axshuri/counter-tournament": {
-      "files": 1,
-      "loc": 576,
-      "pushed_at": "2025-09-20T11:56:03Z"
-    },
-    "axshuri/gitmit": {
-      "files": 33,
-      "loc": 5658,
-      "pushed_at": "2026-06-18T16:59:42Z"
     }
   },
   "version": 1

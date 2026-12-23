@@ -1829,7 +1829,7 @@
           "level": 2
         },
         {
-          "count": 5,
+          "count": 7,
           "date": "2026-12-23",
           "level": 2
         }
@@ -1838,9 +1838,25 @@
       "longest_streak": 9,
       "source": "graphql",
       "to": "2026-12-23",
-      "total": 179
+      "total": 181
     },
     "latest_commits": [
+      {
+        "date": "2026-12-23",
+        "full_name": "axshuri/Nanaininai",
+        "message": "Merge branch 'main' of https://github.com/axshuri/Nanaininai",
+        "repo": "Nanaininai",
+        "sha": "b1f8509",
+        "url": "https://github.com/axshuri/Nanaininai/commit/b1f8509cec2f5b605ba9b4cbf4a11959398c7089"
+      },
+      {
+        "date": "2026-12-23",
+        "full_name": "axshuri/Nanaininai",
+        "message": "Document v1.0.0 release and downloads",
+        "repo": "Nanaininai",
+        "sha": "988ba13",
+        "url": "https://github.com/axshuri/Nanaininai/commit/988ba13901a05ed0a8e7a9e95c7b24d8c2a2034b"
+      },
       {
         "date": "2026-12-23",
         "full_name": "axshuri/Nanaininai",
@@ -1848,22 +1864,6 @@
         "repo": "Nanaininai",
         "sha": "8a46dd8",
         "url": "https://github.com/axshuri/Nanaininai/commit/8a46dd8a512bd4540c96a5e3d54312be4a6d3f4c"
-      },
-      {
-        "date": "2026-12-23",
-        "full_name": "axshuri/Nanaininai",
-        "message": "Fix version banner contract test",
-        "repo": "Nanaininai",
-        "sha": "1fc8cf3",
-        "url": "https://github.com/axshuri/Nanaininai/commit/1fc8cf346a8716f9b684f800e877bec547f2c80f"
-      },
-      {
-        "date": "2026-12-23",
-        "full_name": "axshuri/Nanaininai",
-        "message": "Add translated READMEs and project banner",
-        "repo": "Nanaininai",
-        "sha": "52e5ada",
-        "url": "https://github.com/axshuri/Nanaininai/commit/52e5ada7ed20476f4332fa3d177fe7f0a687053b"
       },
       {
         "date": "2026-09-04",
@@ -1895,90 +1895,90 @@
   "languages": {
     "languages": [
       {
-        "bytes": 1381929,
-        "name": "TypeScript",
-        "percent": 18.6,
-        "repos": 4
-      },
-      {
-        "bytes": 1331396,
+        "bytes": 1272684,
         "name": "JavaScript",
-        "percent": 17.9,
-        "repos": 10
-      },
-      {
-        "bytes": 1235234,
-        "name": "PHP",
-        "percent": 16.6,
-        "repos": 3
-      },
-      {
-        "bytes": 809837,
-        "name": "HTML",
-        "percent": 10.9,
+        "percent": 20.7,
         "repos": 6
       },
       {
-        "bytes": 779305,
-        "name": "C#",
-        "percent": 10.5,
-        "repos": 5
+        "bytes": 957216,
+        "name": "PHP",
+        "percent": 15.5,
+        "repos": 1
+      },
+      {
+        "bytes": 766104,
+        "name": "HTML",
+        "percent": 12.4,
+        "repos": 4
+      },
+      {
+        "bytes": 727310,
+        "name": "TypeScript",
+        "percent": 11.8,
+        "repos": 2
       },
       {
         "bytes": 712843,
         "name": "Python",
-        "percent": 9.6,
+        "percent": 11.6,
+        "repos": 4
+      },
+      {
+        "bytes": 639000,
+        "name": "C#",
+        "percent": 10.4,
         "repos": 4
       },
       {
         "bytes": 638445,
         "name": "Rust",
-        "percent": 8.6,
+        "percent": 10.4,
         "repos": 1
       },
       {
-        "bytes": 545701,
+        "bytes": 445946,
         "name": "Other",
-        "percent": 7.3,
-        "repos": 15
+        "percent": 7.2,
+        "repos": 9
       }
     ],
-    "measured_repositories": 18,
-    "total_bytes": 7434690,
-    "total_languages": 15
+    "measured_repositories": 11,
+    "total_bytes": 6159548,
+    "total_languages": 14
   },
   "loc": {
     "complete": true,
-    "measured_repos": 18,
-    "total_repos": 18
+    "measured_repos": 11,
+    "total_repos": 11
   },
   "metrics": {
     "active_days": 49,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 145,
-    "contributions": 179,
-    "files_counted": 771,
+    "commits": 117,
+    "contributions": 181,
+    "files_counted": 532,
     "followers": 3,
     "language_stats_complete": true,
-    "languages_measured": 18,
+    "languages_measured": 11,
     "latest_activity": "2026-12-23",
-    "lines_of_code": 182143,
-    "public_repositories": 19,
-    "repos_counted_for_loc": 18,
-    "repos_total": 18,
+    "lines_of_code": 149175,
+    "public_repositories": 12,
+    "repos_counted_for_loc": 11,
+    "repos_total": 11,
     "repos_updated_recently": 1,
     "stars": 4
   },
   "profile": {
     "followers": 3,
-    "following": 4,
+    "following": 5,
     "joined": "2025-09-20",
     "joined_year": 2025,
     "location": "Iran",
     "login": "axshuri",
     "name": "ARshi",
-    "public_repositories": 19,
+    "public_repositories": 12,
     "url": "https://github.com/axshuri",
     "website": "https://axshuri.ir"
   },
@@ -1990,8 +1990,8 @@
       "html_url": "https://github.com/axshuri/Nanaininai",
       "language": "Rust",
       "name": "Nanaininai",
-      "pushed_at": "2026-12-23T11:19:39Z",
-      "size": 400,
+      "pushed_at": "2026-12-23T11:48:21Z",
+      "size": 404,
       "stars": 0
     },
     {
@@ -2003,17 +2003,6 @@
       "name": "CS2Tracker",
       "pushed_at": "2026-09-04T17:01:46Z",
       "size": 69,
-      "stars": 0
-    },
-    {
-      "description": "My Personal Portfolio Open Source",
-      "forks": 0,
-      "full_name": "axshuri/MyWebsite",
-      "html_url": "https://github.com/axshuri/MyWebsite",
-      "language": "JavaScript",
-      "name": "MyWebsite",
-      "pushed_at": "2026-09-04T14:38:18Z",
-      "size": 26,
       "stars": 0
     },
     {
@@ -2037,17 +2026,6 @@
       "pushed_at": "2026-08-31T09:02:06Z",
       "size": 50,
       "stars": 4
-    },
-    {
-      "description": " A retro-styled terminal radio player for Windows. A keyboard-first TUI (Spectre.Console) that plays internet radio streams (Icecast/Shoutcast) via LibVLC",
-      "forks": 0,
-      "full_name": "axshuri/Axplayer",
-      "html_url": "https://github.com/axshuri/Axplayer",
-      "language": "C#",
-      "name": "Axplayer",
-      "pushed_at": "2026-08-28T21:17:46Z",
-      "size": 68,
-      "stars": 0
     },
     {
       "description": "Block-based Persian document editor with A4 preview, RTL support, auto-save, and PDF/Word export.",
@@ -2094,28 +2072,6 @@
       "stars": 0
     },
     {
-      "description": "Self-hosted local video streaming platform with automatic metadata, thumbnails, subtitles, playlists, history, and recommendations.",
-      "forks": 0,
-      "full_name": "axshuri/MewoTube",
-      "html_url": "https://github.com/axshuri/MewoTube",
-      "language": "TypeScript",
-      "name": "MewoTube",
-      "pushed_at": "2026-08-27T15:11:18Z",
-      "size": 392,
-      "stars": 0
-    },
-    {
-      "description": "Visual Novel-style reader that transforms PDF, TXT, DOCX, and EPUB books into immersive interactive reading experiences.",
-      "forks": 0,
-      "full_name": "axshuri/VNBookR",
-      "html_url": "https://github.com/axshuri/VNBookR",
-      "language": "TypeScript",
-      "name": "VNBookR",
-      "pushed_at": "2026-08-27T15:09:41Z",
-      "size": 214,
-      "stars": 0
-    },
-    {
       "description": "Portable, installation-free LAN file sharing server with browser access, authentication, real-time updates, and storage management.",
       "forks": 0,
       "full_name": "axshuri/LAN-FileHub",
@@ -2146,39 +2102,6 @@
       "name": "ShahnamehNet",
       "pushed_at": "2026-08-06T09:16:40Z",
       "size": 4795,
-      "stars": 0
-    },
-    {
-      "description": null,
-      "forks": 0,
-      "full_name": "axshuri/gitmit",
-      "html_url": "https://github.com/axshuri/gitmit",
-      "language": "PHP",
-      "name": "gitmit",
-      "pushed_at": "2026-06-18T16:59:42Z",
-      "size": 56,
-      "stars": 0
-    },
-    {
-      "description": null,
-      "forks": 0,
-      "full_name": "axshuri/Cs2Shop",
-      "html_url": "https://github.com/axshuri/Cs2Shop",
-      "language": "PHP",
-      "name": "Cs2Shop",
-      "pushed_at": "2026-06-12T18:33:37Z",
-      "size": 1308,
-      "stars": 0
-    },
-    {
-      "description": null,
-      "forks": 0,
-      "full_name": "axshuri/counter-tournament",
-      "html_url": "https://github.com/axshuri/counter-tournament",
-      "language": "HTML",
-      "name": "counter-tournament",
-      "pushed_at": "2025-09-20T11:56:03Z",
-      "size": 20,
       "stars": 0
     }
   ]

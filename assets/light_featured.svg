@@ -11,7 +11,7 @@
   <text x="52" y="106" font-size="16" fill="#1F2328" font-weight="700">Pord</text>
   <polygon points="448.0,95.0 449.5,98.9 453.7,99.1 450.5,101.8 451.5,105.9 448.0,103.6 444.5,105.9 445.5,101.8 442.3,99.1 446.5,98.9" fill="#9A6700"/>
   <text x="476" y="106" font-size="12" fill="#656D76" text-anchor="end">0</text>
-  <circle cx="57" cy="122" r="4" fill="#0969DA"/>
+  <circle cx="57" cy="122" r="4" fill="#9A6700"/>
   <text x="68" y="126" font-size="11" fill="#656D76">TypeScript</text>
   <text x="476" y="126" font-size="10" fill="#6E7781" text-anchor="end">2026-08-28</text>
   <text x="52" y="150" font-size="10" fill="#6E7781">TypeScript · Next.js · React · IndexedDB</text>
@@ -19,15 +19,15 @@
   <text x="524" y="106" font-size="16" fill="#1F2328" font-weight="700">MewoTube</text>
   <polygon points="920.0,95.0 921.5,98.9 925.7,99.1 922.5,101.8 923.5,105.9 920.0,103.6 916.5,105.9 917.5,101.8 914.3,99.1 918.5,98.9" fill="#9A6700"/>
   <text x="948" y="106" font-size="12" fill="#656D76" text-anchor="end">0</text>
-  <circle cx="529" cy="122" r="4" fill="#0969DA"/>
+  <circle cx="529" cy="122" r="4" fill="#9A6700"/>
   <text x="540" y="126" font-size="11" fill="#656D76">TypeScript</text>
-  <text x="948" y="126" font-size="10" fill="#6E7781" text-anchor="end">2026-08-27</text>
+  <text x="948" y="126" font-size="10" fill="#6E7781" text-anchor="end">—</text>
   <text x="524" y="150" font-size="10" fill="#6E7781">TypeScript · Next.js · Prisma · SQLite · FFmpeg</text>
   <rect x="36" y="182" width="456" height="92" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="52" y="212" font-size="16" fill="#1F2328" font-weight="700">FileVault</text>
   <polygon points="448.0,201.0 449.5,204.9 453.7,205.1 450.5,207.8 451.5,211.9 448.0,209.6 444.5,211.9 445.5,207.8 442.3,205.1 446.5,204.9" fill="#9A6700"/>
   <text x="476" y="212" font-size="12" fill="#656D76" text-anchor="end">0</text>
-  <circle cx="57" cy="228" r="4" fill="#0969DA"/>
+  <circle cx="57" cy="228" r="4" fill="#9A6700"/>
   <text x="68" y="232" font-size="11" fill="#656D76">TypeScript</text>
   <text x="476" y="232" font-size="10" fill="#6E7781" text-anchor="end">2026-08-27</text>
   <text x="52" y="256" font-size="10" fill="#6E7781">TypeScript · Next.js · Prisma · SQLite · Socket.IO</text>
@@ -35,32 +35,32 @@
   <text x="524" y="212" font-size="16" fill="#1F2328" font-weight="700">VNBookR</text>
   <polygon points="920.0,201.0 921.5,204.9 925.7,205.1 922.5,207.8 923.5,211.9 920.0,209.6 916.5,211.9 917.5,207.8 914.3,205.1 918.5,204.9" fill="#9A6700"/>
   <text x="948" y="212" font-size="12" fill="#656D76" text-anchor="end">0</text>
-  <circle cx="529" cy="228" r="4" fill="#0969DA"/>
+  <circle cx="529" cy="228" r="4" fill="#9A6700"/>
   <text x="540" y="232" font-size="11" fill="#656D76">TypeScript</text>
-  <text x="948" y="232" font-size="10" fill="#6E7781" text-anchor="end">2026-08-27</text>
+  <text x="948" y="232" font-size="10" fill="#6E7781" text-anchor="end">—</text>
   <text x="524" y="256" font-size="10" fill="#6E7781">TypeScript · Next.js · React · Zustand</text>
   <rect x="36" y="288" width="456" height="92" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="52" y="318" font-size="16" fill="#1F2328" font-weight="700">Cs2Shop</text>
   <polygon points="448.0,307.0 449.5,310.9 453.7,311.1 450.5,313.8 451.5,317.9 448.0,315.6 444.5,317.9 445.5,313.8 442.3,311.1 446.5,310.9" fill="#9A6700"/>
   <text x="476" y="318" font-size="12" fill="#656D76" text-anchor="end">0</text>
-  <circle cx="57" cy="334" r="4" fill="#8250DF"/>
+  <circle cx="57" cy="334" r="4" fill="#1A7F37"/>
   <text x="68" y="338" font-size="11" fill="#656D76">PHP</text>
-  <text x="476" y="338" font-size="10" fill="#6E7781" text-anchor="end">2026-06-12</text>
+  <text x="476" y="338" font-size="10" fill="#6E7781" text-anchor="end">—</text>
   <text x="52" y="362" font-size="10" fill="#6E7781">PHP</text>
   <rect x="508" y="288" width="456" height="92" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="524" y="318" font-size="16" fill="#1F2328" font-weight="700">gitmit</text>
   <polygon points="920.0,307.0 921.5,310.9 925.7,311.1 922.5,313.8 923.5,317.9 920.0,315.6 916.5,317.9 917.5,313.8 914.3,311.1 918.5,310.9" fill="#9A6700"/>
   <text x="948" y="318" font-size="12" fill="#656D76" text-anchor="end">0</text>
-  <circle cx="529" cy="334" r="4" fill="#8250DF"/>
+  <circle cx="529" cy="334" r="4" fill="#1A7F37"/>
   <text x="540" y="338" font-size="11" fill="#656D76">PHP</text>
-  <text x="948" y="338" font-size="10" fill="#6E7781" text-anchor="end">2026-06-18</text>
+  <text x="948" y="338" font-size="10" fill="#6E7781" text-anchor="end">—</text>
   <text x="524" y="362" font-size="10" fill="#6E7781">PHP</text>
   <rect x="36" y="394" width="456" height="92" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="52" y="424" font-size="16" fill="#1F2328" font-weight="700">counter-tournament</text>
   <polygon points="448.0,413.0 449.5,416.9 453.7,417.1 450.5,419.8 451.5,423.9 448.0,421.6 444.5,423.9 445.5,419.8 442.3,417.1 446.5,416.9" fill="#9A6700"/>
   <text x="476" y="424" font-size="12" fill="#656D76" text-anchor="end">0</text>
-  <circle cx="57" cy="440" r="4" fill="#9A6700"/>
+  <circle cx="57" cy="440" r="4" fill="#8250DF"/>
   <text x="68" y="444" font-size="11" fill="#656D76">HTML</text>
-  <text x="476" y="444" font-size="10" fill="#6E7781" text-anchor="end">2025-09-20</text>
+  <text x="476" y="444" font-size="10" fill="#6E7781" text-anchor="end">—</text>
   <text x="52" y="468" font-size="10" fill="#6E7781">HTML</text>
 </svg>
