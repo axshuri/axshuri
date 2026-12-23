@@ -243,7 +243,7 @@
   <rect x="566" y="182" width="11" height="11" fill="#006D32"/>
   <rect x="580" y="98" width="11" height="11" fill="#006D32"/>
   <rect x="580" y="112" width="11" height="11" fill="#0E4429"/>
-  <rect x="580" y="126" width="11" height="11" fill="#161B22"/>
+  <rect x="580" y="126" width="11" height="11" fill="#0E4429"/>
   <rect x="580" y="140" width="11" height="11" fill="#161B22"/>
   <rect x="580" y="154" width="11" height="11" fill="#0E4429"/>
   <rect x="580" y="168" width="11" height="11" fill="#161B22"/>
@@ -269,20 +269,20 @@
   <rect x="622" y="154" width="11" height="11" fill="#39D353"/>
   <rect x="622" y="168" width="11" height="11" fill="#006D32"/>
   <rect x="622" y="182" width="11" height="11" fill="#006D32"/>
-  <rect x="636" y="98" width="11" height="11" fill="#0E4429"/>
-  <rect x="636" y="112" width="11" height="11" fill="#0E4429"/>
+  <rect x="636" y="98" width="11" height="11" fill="#26A641"/>
+  <rect x="636" y="112" width="11" height="11" fill="#006D32"/>
   <rect x="636" y="126" width="11" height="11" fill="#161B22"/>
   <rect x="636" y="140" width="11" height="11" fill="#161B22"/>
   <rect x="636" y="154" width="11" height="11" fill="#161B22"/>
   <rect x="636" y="168" width="11" height="11" fill="#39D353"/>
   <rect x="636" y="182" width="11" height="11" fill="#161B22"/>
-  <rect x="650" y="98" width="11" height="11" fill="#0E4429"/>
+  <rect x="650" y="98" width="11" height="11" fill="#006D32"/>
   <rect x="650" y="112" width="11" height="11" fill="#161B22"/>
   <rect x="650" y="126" width="11" height="11" fill="#161B22"/>
   <rect x="650" y="140" width="11" height="11" fill="#161B22"/>
   <rect x="650" y="154" width="11" height="11" fill="#0E4429"/>
   <rect x="650" y="168" width="11" height="11" fill="#161B22"/>
-  <rect x="650" y="182" width="11" height="11" fill="#161B22"/>
+  <rect x="650" y="182" width="11" height="11" fill="#0E4429"/>
   <rect x="664" y="98" width="11" height="11" fill="#161B22"/>
   <rect x="664" y="112" width="11" height="11" fill="#161B22"/>
   <rect x="664" y="126" width="11" height="11" fill="#161B22"/>
@@ -384,7 +384,7 @@
   <rect x="860" y="98" width="11" height="11" fill="#161B22"/>
   <rect x="860" y="112" width="11" height="11" fill="#161B22"/>
   <rect x="860" y="126" width="11" height="11" fill="#006D32"/>
-  <rect x="860" y="140" width="11" height="11" fill="#161B22"/>
+  <rect x="860" y="140" width="11" height="11" fill="#006D32"/>
   <text x="36" y="231" font-size="9" fill="#9198A1">LESS · МЕНЬШЕ · کمتر</text>
   <rect x="159.6" y="222" width="11" height="11" fill="#161B22"/>
   <rect x="174.6" y="222" width="11" height="11" fill="#0E4429"/>
@@ -392,6 +392,6 @@
   <rect x="204.6" y="222" width="11" height="11" fill="#26A641"/>
   <rect x="219.6" y="222" width="11" height="11" fill="#39D353"/>
   <text x="242.6" y="231" font-size="9" fill="#9198A1">MORE · БОЛЬШЕ · بیشتر</text>
-  <text x="36" y="250" font-size="9" fill="#6E7681">TOTAL · ИТОГО · 156 · 2025-12-24 → 2026-12-23</text>
+  <text x="36" y="250" font-size="9" fill="#6E7681">TOTAL · ИТОГО · 179 · 2025-12-24 → 2026-12-23</text>
   <text x="964" y="250" font-size="9" fill="#6E7681" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">مجموع</text>
 </svg>

@@ -1,12 +1,12 @@
 {
   "activity": {
     "contributions": {
-      "active_days": 46,
+      "active_days": 49,
       "best_day": {
         "count": 15,
         "date": "2026-09-04"
       },
-      "current_streak": 0,
+      "current_streak": 2,
       "days": [
         {
           "count": 0,
@@ -1119,14 +1119,14 @@
           "level": 2
         },
         {
-          "count": 1,
+          "count": 3,
           "date": "2026-08-03",
           "level": 1
         },
         {
-          "count": 0,
+          "count": 1,
           "date": "2026-08-04",
-          "level": 0
+          "level": 1
         },
         {
           "count": 0,
@@ -1239,7 +1239,7 @@
           "level": 1
         },
         {
-          "count": 12,
+          "count": 13,
           "date": "2026-08-27",
           "level": 4
         },
@@ -1254,14 +1254,14 @@
           "level": 2
         },
         {
-          "count": 1,
+          "count": 8,
           "date": "2026-08-30",
-          "level": 1
+          "level": 3
         },
         {
-          "count": 1,
+          "count": 5,
           "date": "2026-08-31",
-          "level": 1
+          "level": 2
         },
         {
           "count": 0,
@@ -1289,9 +1289,9 @@
           "level": 0
         },
         {
-          "count": 3,
+          "count": 4,
           "date": "2026-09-06",
-          "level": 1
+          "level": 2
         },
         {
           "count": 0,
@@ -1319,9 +1319,9 @@
           "level": 0
         },
         {
-          "count": 0,
+          "count": 2,
           "date": "2026-09-12",
-          "level": 0
+          "level": 1
         },
         {
           "count": 0,
@@ -1829,41 +1829,41 @@
           "level": 2
         },
         {
-          "count": 0,
+          "count": 5,
           "date": "2026-12-23",
-          "level": 0
+          "level": 2
         }
       ],
       "from": "2025-12-24",
       "longest_streak": 9,
       "source": "graphql",
       "to": "2026-12-23",
-      "total": 156
+      "total": 179
     },
     "latest_commits": [
       {
-        "date": "2026-09-10",
+        "date": "2026-12-23",
         "full_name": "axshuri/Nanaininai",
-        "message": "Refresh README and add marketing SVGs",
+        "message": "Merge pull request #1 from axshuri/fix/version-banner-contract",
         "repo": "Nanaininai",
-        "sha": "904801c",
-        "url": "https://github.com/axshuri/Nanaininai/commit/904801cb85911add5be0fc0e9e06e4e432752437"
+        "sha": "8a46dd8",
+        "url": "https://github.com/axshuri/Nanaininai/commit/8a46dd8a512bd4540c96a5e3d54312be4a6d3f4c"
       },
       {
-        "date": "2026-09-10",
+        "date": "2026-12-23",
         "full_name": "axshuri/Nanaininai",
-        "message": "Add Nanaininai.Core, Windows TUI & platform services",
+        "message": "Fix version banner contract test",
         "repo": "Nanaininai",
-        "sha": "1155028",
-        "url": "https://github.com/axshuri/Nanaininai/commit/11550283c7d28838511bfd37e7744dcb469bfa9b"
+        "sha": "1fc8cf3",
+        "url": "https://github.com/axshuri/Nanaininai/commit/1fc8cf346a8716f9b684f800e877bec547f2c80f"
       },
       {
-        "date": "2026-09-06",
+        "date": "2026-12-23",
         "full_name": "axshuri/Nanaininai",
-        "message": "Add initial Nanaininai project, build script, and README tutorial",
+        "message": "Add translated READMEs and project banner",
         "repo": "Nanaininai",
-        "sha": "b913de3",
-        "url": "https://github.com/axshuri/Nanaininai/commit/b913de36cae20e2c5c91088c2475c326dbee57e8"
+        "sha": "52e5ada",
+        "url": "https://github.com/axshuri/Nanaininai/commit/52e5ada7ed20476f4332fa3d177fe7f0a687053b"
       },
       {
         "date": "2026-09-04",
@@ -1897,55 +1897,55 @@
       {
         "bytes": 1381929,
         "name": "TypeScript",
-        "percent": 20.4,
+        "percent": 18.6,
         "repos": 4
       },
       {
         "bytes": 1331396,
         "name": "JavaScript",
-        "percent": 19.7,
+        "percent": 17.9,
         "repos": 10
       },
       {
         "bytes": 1235234,
         "name": "PHP",
-        "percent": 18.2,
+        "percent": 16.6,
         "repos": 3
       },
       {
         "bytes": 809837,
         "name": "HTML",
-        "percent": 12.0,
+        "percent": 10.9,
         "repos": 6
       },
       {
         "bytes": 779305,
         "name": "C#",
-        "percent": 11.5,
+        "percent": 10.5,
         "repos": 5
       },
       {
-        "bytes": 691783,
+        "bytes": 712843,
         "name": "Python",
-        "percent": 10.2,
+        "percent": 9.6,
         "repos": 4
       },
       {
-        "bytes": 331585,
-        "name": "CSS",
-        "percent": 4.9,
-        "repos": 10
+        "bytes": 638445,
+        "name": "Rust",
+        "percent": 8.6,
+        "repos": 1
       },
       {
-        "bytes": 214116,
+        "bytes": 545701,
         "name": "Other",
-        "percent": 3.2,
-        "repos": 9
+        "percent": 7.3,
+        "repos": 15
       }
     ],
     "measured_repositories": 18,
-    "total_bytes": 6775185,
-    "total_languages": 14
+    "total_bytes": 7434690,
+    "total_languages": 15
   },
   "loc": {
     "complete": true,
@@ -1953,21 +1953,21 @@
     "total_repos": 18
   },
   "metrics": {
-    "active_days": 46,
+    "active_days": 49,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 141,
-    "contributions": 156,
-    "files_counted": 704,
+    "commits": 145,
+    "contributions": 179,
+    "files_counted": 771,
     "followers": 3,
     "language_stats_complete": true,
     "languages_measured": 18,
-    "latest_activity": "2026-09-10",
-    "lines_of_code": 164318,
+    "latest_activity": "2026-12-23",
+    "lines_of_code": 182143,
     "public_repositories": 19,
     "repos_counted_for_loc": 18,
     "repos_total": 18,
-    "repos_updated_recently": 0,
+    "repos_updated_recently": 1,
     "stars": 4
   },
   "profile": {
@@ -1988,10 +1988,10 @@
       "forks": 0,
       "full_name": "axshuri/Nanaininai",
       "html_url": "https://github.com/axshuri/Nanaininai",
-      "language": "C#",
+      "language": "Rust",
       "name": "Nanaininai",
-      "pushed_at": "2026-09-10T13:26:18Z",
-      "size": 109,
+      "pushed_at": "2026-12-23T11:19:39Z",
+      "size": 400,
       "stars": 0
     },
     {
