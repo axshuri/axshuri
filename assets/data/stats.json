@@ -1829,18 +1829,26 @@
           "level": 0
         },
         {
-          "count": 3,
+          "count": 4,
           "date": "2026-12-25",
-          "level": 1
+          "level": 2
         }
       ],
       "from": "2025-12-26",
       "longest_streak": 9,
       "source": "graphql",
       "to": "2026-12-25",
-      "total": 184
+      "total": 185
     },
     "latest_commits": [
+      {
+        "date": "2026-12-25",
+        "full_name": "axshuri/CS2-Network",
+        "message": "Harden Windows CI and release publishing",
+        "repo": "CS2-Network",
+        "sha": "edc19be",
+        "url": "https://github.com/axshuri/CS2-Network/commit/edc19be6a835560b442d52775213cdb27586e6b8"
+      },
       {
         "date": "2026-12-25",
         "full_name": "axshuri/CS2-Network",
@@ -1856,14 +1864,6 @@
         "repo": "CS2-Network",
         "sha": "08359d6",
         "url": "https://github.com/axshuri/CS2-Network/commit/08359d63e32bc082694f5852d8d779d2d0af0c27"
-      },
-      {
-        "date": "2026-12-25",
-        "full_name": "axshuri/CS2-Network",
-        "message": "Add Windows CS2 network diagnostics app",
-        "repo": "CS2-Network",
-        "sha": "845e707",
-        "url": "https://github.com/axshuri/CS2-Network/commit/845e707fd6180dd4c1374a51e13b21ff628f392e"
       },
       {
         "date": "2026-12-23",
@@ -1948,24 +1948,24 @@
     "total_languages": 14
   },
   "loc": {
-    "complete": true,
-    "measured_repos": 12,
+    "complete": false,
+    "measured_repos": 11,
     "total_repos": 12
   },
   "metrics": {
     "active_days": 50,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 121,
-    "contributions": 184,
-    "files_counted": 549,
+    "commits": 122,
+    "contributions": 185,
+    "files_counted": 532,
     "followers": 3,
     "language_stats_complete": true,
     "languages_measured": 12,
     "latest_activity": "2026-12-25",
-    "lines_of_code": 153700,
+    "lines_of_code": 149175,
     "public_repositories": 13,
-    "repos_counted_for_loc": 12,
+    "repos_counted_for_loc": 11,
     "repos_total": 12,
     "repos_updated_recently": 2,
     "stars": 4
@@ -1990,8 +1990,8 @@
       "html_url": "https://github.com/axshuri/CS2-Network",
       "language": "Rust",
       "name": "CS2-Network",
-      "pushed_at": "2026-12-25T10:02:00Z",
-      "size": 127,
+      "pushed_at": "2026-12-25T19:35:11Z",
+      "size": 182,
       "stars": 0
     },
     {
