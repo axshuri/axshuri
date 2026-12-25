@@ -384,7 +384,7 @@
   <rect x="860" y="126" width="11" height="11" fill="#006D32"/>
   <rect x="860" y="140" width="11" height="11" fill="#006D32"/>
   <rect x="860" y="154" width="11" height="11" fill="#161B22"/>
-  <rect x="860" y="168" width="11" height="11" fill="#161B22"/>
+  <rect x="860" y="168" width="11" height="11" fill="#0E4429"/>
   <text x="36" y="231" font-size="9" fill="#9198A1">LESS · МЕНЬШЕ · کمتر</text>
   <rect x="159.6" y="222" width="11" height="11" fill="#161B22"/>
   <rect x="174.6" y="222" width="11" height="11" fill="#0E4429"/>
@@ -392,6 +392,6 @@
   <rect x="204.6" y="222" width="11" height="11" fill="#26A641"/>
   <rect x="219.6" y="222" width="11" height="11" fill="#39D353"/>
   <text x="242.6" y="231" font-size="9" fill="#9198A1">MORE · БОЛЬШЕ · بیشتر</text>
-  <text x="36" y="250" font-size="9" fill="#6E7681">TOTAL · ИТОГО · 181 · 2025-12-26 → 2026-12-25</text>
+  <text x="36" y="250" font-size="9" fill="#6E7681">TOTAL · ИТОГО · 184 · 2025-12-26 → 2026-12-25</text>
   <text x="964" y="250" font-size="9" fill="#6E7681" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">مجموع</text>
 </svg>

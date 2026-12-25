@@ -1,12 +1,12 @@
 {
   "activity": {
     "contributions": {
-      "active_days": 49,
+      "active_days": 50,
       "best_day": {
         "count": 15,
         "date": "2026-09-04"
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "days": [
         {
           "count": 0,
@@ -1829,18 +1829,42 @@
           "level": 0
         },
         {
-          "count": 0,
+          "count": 3,
           "date": "2026-12-25",
-          "level": 0
+          "level": 1
         }
       ],
       "from": "2025-12-26",
       "longest_streak": 9,
       "source": "graphql",
       "to": "2026-12-25",
-      "total": 181
+      "total": 184
     },
     "latest_commits": [
+      {
+        "date": "2026-12-25",
+        "full_name": "axshuri/CS2-Network",
+        "message": "Add localized project documentation and branding",
+        "repo": "CS2-Network",
+        "sha": "198e3fa",
+        "url": "https://github.com/axshuri/CS2-Network/commit/198e3fae4c6bb40bcac6c9faba22f7b4ecdeaf3f"
+      },
+      {
+        "date": "2026-12-25",
+        "full_name": "axshuri/CS2-Network",
+        "message": "Add network insights and workflow checks",
+        "repo": "CS2-Network",
+        "sha": "08359d6",
+        "url": "https://github.com/axshuri/CS2-Network/commit/08359d63e32bc082694f5852d8d779d2d0af0c27"
+      },
+      {
+        "date": "2026-12-25",
+        "full_name": "axshuri/CS2-Network",
+        "message": "Add Windows CS2 network diagnostics app",
+        "repo": "CS2-Network",
+        "sha": "845e707",
+        "url": "https://github.com/axshuri/CS2-Network/commit/845e707fd6180dd4c1374a51e13b21ff628f392e"
+      },
       {
         "date": "2026-12-23",
         "full_name": "axshuri/Nanaininai",
@@ -1864,30 +1888,6 @@
         "repo": "Nanaininai",
         "sha": "8a46dd8",
         "url": "https://github.com/axshuri/Nanaininai/commit/8a46dd8a512bd4540c96a5e3d54312be4a6d3f4c"
-      },
-      {
-        "date": "2026-09-04",
-        "full_name": "axshuri/CS2Tracker",
-        "message": "Update 03",
-        "repo": "CS2Tracker",
-        "sha": "fd399ce",
-        "url": "https://github.com/axshuri/CS2Tracker/commit/fd399cef4af0c23fd0b9f08acef45dbb56449885"
-      },
-      {
-        "date": "2026-09-04",
-        "full_name": "axshuri/CS2Tracker",
-        "message": "Update 02",
-        "repo": "CS2Tracker",
-        "sha": "94f0baf",
-        "url": "https://github.com/axshuri/CS2Tracker/commit/94f0bafc205510f3bd3aee792a72a1707dca0592"
-      },
-      {
-        "date": "2026-09-04",
-        "full_name": "axshuri/CS2Tracker",
-        "message": "Update 01",
-        "repo": "CS2Tracker",
-        "sha": "18453ca",
-        "url": "https://github.com/axshuri/CS2Tracker/commit/18453ca07fcb6c55b7b13049ca5f45c83979c412"
       }
     ],
     "window_days": 30
@@ -1897,77 +1897,77 @@
       {
         "bytes": 1272684,
         "name": "JavaScript",
-        "percent": 20.7,
+        "percent": 20.1,
         "repos": 6
       },
       {
         "bytes": 957216,
         "name": "PHP",
-        "percent": 15.5,
+        "percent": 15.1,
         "repos": 1
+      },
+      {
+        "bytes": 800098,
+        "name": "Rust",
+        "percent": 12.7,
+        "repos": 2
       },
       {
         "bytes": 766104,
         "name": "HTML",
-        "percent": 12.4,
+        "percent": 12.1,
         "repos": 4
       },
       {
         "bytes": 727310,
         "name": "TypeScript",
-        "percent": 11.8,
+        "percent": 11.5,
         "repos": 2
       },
       {
         "bytes": 712843,
         "name": "Python",
-        "percent": 11.6,
+        "percent": 11.3,
         "repos": 4
       },
       {
         "bytes": 639000,
         "name": "C#",
-        "percent": 10.4,
+        "percent": 10.1,
         "repos": 4
-      },
-      {
-        "bytes": 638445,
-        "name": "Rust",
-        "percent": 10.4,
-        "repos": 1
       },
       {
         "bytes": 445946,
         "name": "Other",
-        "percent": 7.2,
+        "percent": 7.1,
         "repos": 9
       }
     ],
-    "measured_repositories": 11,
-    "total_bytes": 6159548,
+    "measured_repositories": 12,
+    "total_bytes": 6321201,
     "total_languages": 14
   },
   "loc": {
-    "complete": true,
+    "complete": false,
     "measured_repos": 11,
-    "total_repos": 11
+    "total_repos": 12
   },
   "metrics": {
-    "active_days": 49,
+    "active_days": 50,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 117,
-    "contributions": 181,
+    "commits": 121,
+    "contributions": 184,
     "files_counted": 532,
     "followers": 3,
     "language_stats_complete": true,
-    "languages_measured": 11,
-    "latest_activity": "2026-12-23",
+    "languages_measured": 12,
+    "latest_activity": "2026-12-25",
     "lines_of_code": 149175,
-    "public_repositories": 12,
+    "public_repositories": 13,
     "repos_counted_for_loc": 11,
-    "repos_total": 11,
-    "repos_updated_recently": 1,
+    "repos_total": 12,
+    "repos_updated_recently": 2,
     "stars": 4
   },
   "profile": {
@@ -1978,11 +1978,22 @@
     "location": "Iran",
     "login": "axshuri",
     "name": "ARshi",
-    "public_repositories": 12,
+    "public_repositories": 13,
     "url": "https://github.com/axshuri",
     "website": "https://axshuri.ir"
   },
   "repositories": [
+    {
+      "description": "A Windows desktop tool for CS2 players and network engineers. Find Steam relays, measure the path to each address and see whether changing DNS resolvers changes the destination.",
+      "forks": 0,
+      "full_name": "axshuri/CS2-Network",
+      "html_url": "https://github.com/axshuri/CS2-Network",
+      "language": "Rust",
+      "name": "CS2-Network",
+      "pushed_at": "2026-12-25T10:02:00Z",
+      "size": 127,
+      "stars": 0
+    },
     {
       "description": "Windows LAN Networking Automation Agent",
       "forks": 0,

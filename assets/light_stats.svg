@@ -10,11 +10,11 @@
   <rect x="36" y="72" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="48" y="92" font-size="9" fill="#6E7781" letter-spacing="1">01</text>
   <text x="70" y="92" font-size="9" fill="#656D76">REPOSITORIES · РЕПОЗИТОРИИ · مخازن</text>
-  <text x="48" y="140" font-size="30" fill="#1F2328" font-weight="800">12</text>
+  <text x="48" y="140" font-size="30" fill="#1F2328" font-weight="800">13</text>
   <rect x="350" y="72" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="362" y="92" font-size="9" fill="#6E7781" letter-spacing="1">02</text>
   <text x="384" y="92" font-size="9" fill="#656D76">COMMITS · КОММИТЫ · کامیت‌ها</text>
-  <text x="362" y="140" font-size="30" fill="#1F2328" font-weight="800">117</text>
+  <text x="362" y="140" font-size="30" fill="#1F2328" font-weight="800">121</text>
   <rect x="664" y="72" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="676" y="92" font-size="9" fill="#6E7781" letter-spacing="1">03</text>
   <text x="698" y="92" font-size="9" fill="#656D76">STARS · ЗВЁЗДЫ · ستاره‌ها</text>
@@ -26,11 +26,11 @@
   <rect x="350" y="172" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="362" y="192" font-size="9" fill="#6E7781" letter-spacing="1">05</text>
   <text x="384" y="192" font-size="9" fill="#656D76">CONTRIBUTIONS · ВКЛАД · مشارکت‌ها</text>
-  <text x="362" y="240" font-size="30" fill="#1F2328" font-weight="800">181</text>
+  <text x="362" y="240" font-size="30" fill="#1F2328" font-weight="800">184</text>
   <rect x="664" y="172" width="300" height="86" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
   <text x="676" y="192" font-size="9" fill="#6E7781" letter-spacing="1">06</text>
   <text x="698" y="192" font-size="9" fill="#656D76">LINES OF CODE · СТРОК КОДА · خطوط کد</text>
   <text x="676" y="240" font-size="30" fill="#1F2328" font-weight="800">149,175</text>
-  <text x="36" y="276" font-size="9" fill="#6E7781">DATA · ДАННЫЕ · 2026-12-23</text>
+  <text x="36" y="276" font-size="9" fill="#6E7781">DATA · ДАННЫЕ · 2026-12-25</text>
   <text x="964" y="276" font-size="9" fill="#6E7781" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">داده</text>
 </svg>
