@@ -20,7 +20,6 @@
   <text x="706" y="86" font-size="9" fill="#6E7781" letter-spacing="0.8">OCT</text>
   <text x="762" y="86" font-size="9" fill="#6E7781" letter-spacing="0.8">NOV</text>
   <text x="832" y="86" font-size="9" fill="#6E7781" letter-spacing="0.8">DEC</text>
-  <rect x="132" y="168" width="11" height="11" fill="#EBEDF0"/>
   <rect x="132" y="182" width="11" height="11" fill="#EBEDF0"/>
   <rect x="146" y="98" width="11" height="11" fill="#EBEDF0"/>
   <rect x="146" y="112" width="11" height="11" fill="#EBEDF0"/>
@@ -385,6 +384,7 @@
   <rect x="860" y="140" width="11" height="11" fill="#40C463"/>
   <rect x="860" y="154" width="11" height="11" fill="#EBEDF0"/>
   <rect x="860" y="168" width="11" height="11" fill="#40C463"/>
+  <rect x="860" y="182" width="11" height="11" fill="#EBEDF0"/>
   <text x="36" y="231" font-size="9" fill="#656D76">LESS · МЕНЬШЕ · کمتر</text>
   <rect x="159.6" y="222" width="11" height="11" fill="#EBEDF0"/>
   <rect x="174.6" y="222" width="11" height="11" fill="#9BE9A8"/>
@@ -392,6 +392,6 @@
   <rect x="204.6" y="222" width="11" height="11" fill="#30A14E"/>
   <rect x="219.6" y="222" width="11" height="11" fill="#216E39"/>
   <text x="242.6" y="231" font-size="9" fill="#656D76">MORE · БОЛЬШЕ · بیشتر</text>
-  <text x="36" y="250" font-size="9" fill="#6E7781">TOTAL · ИТОГО · 185 · 2025-12-26 → 2026-12-25</text>
+  <text x="36" y="250" font-size="9" fill="#6E7781">TOTAL · ИТОГО · 185 · 2025-12-27 → 2026-12-26</text>
   <text x="964" y="250" font-size="9" fill="#6E7781" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">مجموع</text>
 </svg>
