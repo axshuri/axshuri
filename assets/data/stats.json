@@ -1829,7 +1829,7 @@
           "level": 0
         },
         {
-          "count": 4,
+          "count": 7,
           "date": "2026-12-27",
           "level": 2
         }
@@ -1838,32 +1838,32 @@
       "longest_streak": 9,
       "source": "graphql",
       "to": "2026-12-27",
-      "total": 189
+      "total": 192
     },
     "latest_commits": [
       {
-        "date": "2026-12-25",
+        "date": "2026-12-27",
         "full_name": "axshuri/CS2-Network",
-        "message": "Harden Windows CI and release publishing",
+        "message": "Allow release versions without a v prefix",
         "repo": "CS2-Network",
-        "sha": "edc19be",
-        "url": "https://github.com/axshuri/CS2-Network/commit/edc19be6a835560b442d52775213cdb27586e6b8"
+        "sha": "deeb3d5",
+        "url": "https://github.com/axshuri/CS2-Network/commit/deeb3d587a18835c9ef8547c07cef73a716551d8"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-27",
         "full_name": "axshuri/CS2-Network",
-        "message": "Add localized project documentation and branding",
+        "message": "Add relay summaries and licensing",
         "repo": "CS2-Network",
-        "sha": "198e3fa",
-        "url": "https://github.com/axshuri/CS2-Network/commit/198e3fae4c6bb40bcac6c9faba22f7b4ecdeaf3f"
+        "sha": "30afdad",
+        "url": "https://github.com/axshuri/CS2-Network/commit/30afdad1cffa96faf83749887a04b0fcb14cb7da"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-27",
         "full_name": "axshuri/CS2-Network",
-        "message": "Add network insights and workflow checks",
+        "message": "Updating Ui/Ux and Fixing Release Build",
         "repo": "CS2-Network",
-        "sha": "08359d6",
-        "url": "https://github.com/axshuri/CS2-Network/commit/08359d63e32bc082694f5852d8d779d2d0af0c27"
+        "sha": "fdaf33e",
+        "url": "https://github.com/axshuri/CS2-Network/commit/fdaf33e19a52e4456ee8dfcb9b927498dffa9276"
       },
       {
         "date": "2026-12-23",
@@ -1897,7 +1897,7 @@
       {
         "bytes": 1272684,
         "name": "JavaScript",
-        "percent": 20.1,
+        "percent": 20.0,
         "repos": 6
       },
       {
@@ -1907,9 +1907,9 @@
         "repos": 1
       },
       {
-        "bytes": 800098,
+        "bytes": 833060,
         "name": "Rust",
-        "percent": 12.7,
+        "percent": 13.1,
         "repos": 2
       },
       {
@@ -1921,13 +1921,13 @@
       {
         "bytes": 727310,
         "name": "TypeScript",
-        "percent": 11.5,
+        "percent": 11.4,
         "repos": 2
       },
       {
         "bytes": 712843,
         "name": "Python",
-        "percent": 11.3,
+        "percent": 11.2,
         "repos": 4
       },
       {
@@ -1939,33 +1939,33 @@
       {
         "bytes": 445946,
         "name": "Other",
-        "percent": 7.1,
+        "percent": 7.0,
         "repos": 9
       }
     ],
     "measured_repositories": 12,
-    "total_bytes": 6321201,
+    "total_bytes": 6354163,
     "total_languages": 14
   },
   "loc": {
-    "complete": true,
-    "measured_repos": 12,
+    "complete": false,
+    "measured_repos": 11,
     "total_repos": 12
   },
   "metrics": {
     "active_days": 51,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 122,
-    "contributions": 189,
-    "files_counted": 549,
+    "commits": 125,
+    "contributions": 192,
+    "files_counted": 532,
     "followers": 3,
     "language_stats_complete": true,
     "languages_measured": 12,
-    "latest_activity": "2026-12-25",
-    "lines_of_code": 153700,
+    "latest_activity": "2026-12-27",
+    "lines_of_code": 149175,
     "public_repositories": 13,
-    "repos_counted_for_loc": 12,
+    "repos_counted_for_loc": 11,
     "repos_total": 12,
     "repos_updated_recently": 2,
     "stars": 4
@@ -1990,12 +1990,12 @@
       "html_url": "https://github.com/axshuri/CS2-Network",
       "language": "Rust",
       "name": "CS2-Network",
-      "pushed_at": "2026-12-25T19:35:11Z",
-      "size": 182,
+      "pushed_at": "2026-12-27T20:07:41Z",
+      "size": 252,
       "stars": 0
     },
     {
-      "description": "Windows LAN Networking Automation Agent",
+      "description": "Nanaininai is a terminal-based Windows LAN administration tool. It takes a PC with incomplete or inconsistent network settings and turns it into a validated LAN node with working IPv4 connectivity, SMB file sharing and, where needed, mapped network drives. ",
       "forks": 0,
       "full_name": "axshuri/Nanaininai",
       "html_url": "https://github.com/axshuri/Nanaininai",
