@@ -6,13 +6,8 @@
         "count": 15,
         "date": "2026-09-04"
       },
-      "current_streak": 2,
+      "current_streak": 0,
       "days": [
-        {
-          "count": 0,
-          "date": "2025-12-29",
-          "level": 0
-        },
         {
           "count": 0,
           "date": "2025-12-30",
@@ -1832,12 +1827,17 @@
           "count": 2,
           "date": "2026-12-28",
           "level": 1
+        },
+        {
+          "count": 0,
+          "date": "2026-12-29",
+          "level": 0
         }
       ],
-      "from": "2025-12-29",
+      "from": "2025-12-30",
       "longest_streak": 9,
       "source": "graphql",
-      "to": "2026-12-28",
+      "to": "2026-12-29",
       "total": 194
     },
     "latest_commits": [
