@@ -1,12 +1,12 @@
 {
   "activity": {
     "contributions": {
-      "active_days": 51,
+      "active_days": 52,
       "best_day": {
         "count": 15,
         "date": "2026-09-04"
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "days": [
         {
           "count": 0,
@@ -1829,18 +1829,34 @@
           "level": 0
         },
         {
-          "count": 0,
+          "count": 3,
           "date": "2026-12-31",
-          "level": 0
+          "level": 1
         }
       ],
       "from": "2026-01-01",
       "longest_streak": 9,
       "source": "graphql",
       "to": "2026-12-31",
-      "total": 192
+      "total": 195
     },
     "latest_commits": [
+      {
+        "date": "2026-12-31",
+        "full_name": "axshuri/Nava",
+        "message": "Version 0.1",
+        "repo": "Nava",
+        "sha": "6ea7ad5",
+        "url": "https://github.com/axshuri/Nava/commit/6ea7ad5881771bcee1c5959809d0c324c306d993"
+      },
+      {
+        "date": "2026-12-31",
+        "full_name": "axshuri/Nava",
+        "message": "Initial commit",
+        "repo": "Nava",
+        "sha": "3fcfa91",
+        "url": "https://github.com/axshuri/Nava/commit/3fcfa91efb2531f0dbb2c3a39e519476a4db03c2"
+      },
       {
         "date": "2026-12-27",
         "full_name": "axshuri/CS2-Network",
@@ -1872,22 +1888,6 @@
         "repo": "Nanaininai",
         "sha": "b1f8509",
         "url": "https://github.com/axshuri/Nanaininai/commit/b1f8509cec2f5b605ba9b4cbf4a11959398c7089"
-      },
-      {
-        "date": "2026-12-23",
-        "full_name": "axshuri/Nanaininai",
-        "message": "Document v1.0.0 release and downloads",
-        "repo": "Nanaininai",
-        "sha": "988ba13",
-        "url": "https://github.com/axshuri/Nanaininai/commit/988ba13901a05ed0a8e7a9e95c7b24d8c2a2034b"
-      },
-      {
-        "date": "2026-12-23",
-        "full_name": "axshuri/Nanaininai",
-        "message": "Merge pull request #1 from axshuri/fix/version-banner-contract",
-        "repo": "Nanaininai",
-        "sha": "8a46dd8",
-        "url": "https://github.com/axshuri/Nanaininai/commit/8a46dd8a512bd4540c96a5e3d54312be4a6d3f4c"
       }
     ],
     "window_days": 30
@@ -1897,25 +1897,25 @@
       {
         "bytes": 1272684,
         "name": "JavaScript",
-        "percent": 20.0,
+        "percent": 19.9,
         "repos": 6
       },
       {
         "bytes": 957216,
         "name": "PHP",
-        "percent": 15.1,
+        "percent": 15.0,
         "repos": 1
       },
       {
-        "bytes": 833060,
+        "bytes": 833672,
         "name": "Rust",
-        "percent": 13.1,
-        "repos": 2
+        "percent": 13.0,
+        "repos": 3
       },
       {
         "bytes": 766104,
         "name": "HTML",
-        "percent": 12.1,
+        "percent": 12.0,
         "repos": 4
       },
       {
@@ -1925,49 +1925,49 @@
         "repos": 2
       },
       {
-        "bytes": 712843,
+        "bytes": 714391,
         "name": "Python",
         "percent": 11.2,
-        "repos": 4
+        "repos": 5
       },
       {
-        "bytes": 639000,
+        "bytes": 670713,
         "name": "C#",
-        "percent": 10.1,
-        "repos": 4
+        "percent": 10.5,
+        "repos": 5
       },
       {
-        "bytes": 445946,
+        "bytes": 453047,
         "name": "Other",
-        "percent": 7.0,
-        "repos": 9
+        "percent": 7.1,
+        "repos": 10
       }
     ],
-    "measured_repositories": 12,
-    "total_bytes": 6354163,
+    "measured_repositories": 13,
+    "total_bytes": 6395137,
     "total_languages": 14
   },
   "loc": {
-    "complete": true,
+    "complete": false,
     "measured_repos": 12,
-    "total_repos": 12
+    "total_repos": 13
   },
   "metrics": {
-    "active_days": 51,
+    "active_days": 52,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 125,
-    "contributions": 192,
+    "commits": 127,
+    "contributions": 195,
     "files_counted": 550,
     "followers": 3,
     "language_stats_complete": true,
-    "languages_measured": 12,
-    "latest_activity": "2026-12-27",
+    "languages_measured": 13,
+    "latest_activity": "2026-12-31",
     "lines_of_code": 154553,
-    "public_repositories": 13,
+    "public_repositories": 14,
     "repos_counted_for_loc": 12,
-    "repos_total": 12,
-    "repos_updated_recently": 2,
+    "repos_total": 13,
+    "repos_updated_recently": 3,
     "stars": 4
   },
   "profile": {
@@ -1978,11 +1978,22 @@
     "location": "Iran",
     "login": "axshuri",
     "name": "ARshi",
-    "public_repositories": 13,
+    "public_repositories": 14,
     "url": "https://github.com/axshuri",
     "website": "https://axshuri.ir"
   },
   "repositories": [
+    {
+      "description": null,
+      "forks": 0,
+      "full_name": "axshuri/Nava",
+      "html_url": "https://github.com/axshuri/Nava",
+      "language": "C#",
+      "name": "Nava",
+      "pushed_at": "2026-12-31T15:53:22Z",
+      "size": 0,
+      "stars": 0
+    },
     {
       "description": "A Windows desktop tool for CS2 players and network engineers. Find Steam relays, measure the path to each address and see whether changing DNS resolvers changes the destination.",
       "forks": 0,

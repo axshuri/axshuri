@@ -74,6 +74,16 @@
       },
       "pushed_at": "2026-12-23T11:48:21Z"
     },
+    "axshuri/Nava": {
+      "data": {
+        "Batchfile": 499,
+        "C#": 31713,
+        "PowerShell": 6602,
+        "Python": 1548,
+        "Rust": 612
+      },
+      "pushed_at": "2026-12-31T15:53:22Z"
+    },
     "axshuri/NetSupport-School-Bypass": {
       "data": {
         "Batchfile": 6771,
