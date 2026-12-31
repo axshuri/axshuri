@@ -1948,8 +1948,8 @@
     "total_languages": 14
   },
   "loc": {
-    "complete": false,
-    "measured_repos": 12,
+    "complete": true,
+    "measured_repos": 13,
     "total_repos": 13
   },
   "metrics": {
@@ -1958,14 +1958,14 @@
     "commit_stats_complete": true,
     "commits": 128,
     "contributions": 196,
-    "files_counted": 550,
+    "files_counted": 566,
     "followers": 3,
     "language_stats_complete": true,
     "languages_measured": 13,
     "latest_activity": "2026-12-31",
-    "lines_of_code": 154553,
+    "lines_of_code": 155598,
     "public_repositories": 14,
-    "repos_counted_for_loc": 12,
+    "repos_counted_for_loc": 13,
     "repos_total": 13,
     "repos_updated_recently": 3,
     "stars": 4
