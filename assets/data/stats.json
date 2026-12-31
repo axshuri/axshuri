@@ -1829,18 +1829,26 @@
           "level": 0
         },
         {
-          "count": 3,
+          "count": 4,
           "date": "2026-12-31",
-          "level": 1
+          "level": 2
         }
       ],
       "from": "2026-01-01",
       "longest_streak": 9,
       "source": "graphql",
       "to": "2026-12-31",
-      "total": 195
+      "total": 196
     },
     "latest_commits": [
+      {
+        "date": "2026-12-31",
+        "full_name": "axshuri/Nava",
+        "message": "Updating ReadMe and GitHub Action",
+        "repo": "Nava",
+        "sha": "b87d91e",
+        "url": "https://github.com/axshuri/Nava/commit/b87d91ea687653ff50a991471cc385dfd6f24ac3"
+      },
       {
         "date": "2026-12-31",
         "full_name": "axshuri/Nava",
@@ -1880,14 +1888,6 @@
         "repo": "CS2-Network",
         "sha": "fdaf33e",
         "url": "https://github.com/axshuri/CS2-Network/commit/fdaf33e19a52e4456ee8dfcb9b927498dffa9276"
-      },
-      {
-        "date": "2026-12-23",
-        "full_name": "axshuri/Nanaininai",
-        "message": "Merge branch 'main' of https://github.com/axshuri/Nanaininai",
-        "repo": "Nanaininai",
-        "sha": "b1f8509",
-        "url": "https://github.com/axshuri/Nanaininai/commit/b1f8509cec2f5b605ba9b4cbf4a11959398c7089"
       }
     ],
     "window_days": 30
@@ -1903,7 +1903,7 @@
       {
         "bytes": 957216,
         "name": "PHP",
-        "percent": 15.0,
+        "percent": 14.9,
         "repos": 1
       },
       {
@@ -1925,26 +1925,26 @@
         "repos": 2
       },
       {
-        "bytes": 714391,
+        "bytes": 715783,
         "name": "Python",
         "percent": 11.2,
         "repos": 5
       },
       {
-        "bytes": 670713,
+        "bytes": 677813,
         "name": "C#",
-        "percent": 10.5,
+        "percent": 10.6,
         "repos": 5
       },
       {
-        "bytes": 453047,
+        "bytes": 456252,
         "name": "Other",
         "percent": 7.1,
         "repos": 10
       }
     ],
     "measured_repositories": 13,
-    "total_bytes": 6395137,
+    "total_bytes": 6406834,
     "total_languages": 14
   },
   "loc": {
@@ -1956,8 +1956,8 @@
     "active_days": 52,
     "activity_window_days": 30,
     "commit_stats_complete": true,
-    "commits": 127,
-    "contributions": 195,
+    "commits": 128,
+    "contributions": 196,
     "files_counted": 550,
     "followers": 3,
     "language_stats_complete": true,
@@ -1984,14 +1984,14 @@
   },
   "repositories": [
     {
-      "description": null,
+      "description": "Nava trims pauses from commentary and has an adapter for TinyASR Persian. Audio stays local. Only public dependencies and model files require network access.",
       "forks": 0,
       "full_name": "axshuri/Nava",
       "html_url": "https://github.com/axshuri/Nava",
       "language": "C#",
       "name": "Nava",
-      "pushed_at": "2026-12-31T15:53:22Z",
-      "size": 0,
+      "pushed_at": "2026-12-31T16:40:53Z",
+      "size": 100,
       "stars": 0
     },
     {
