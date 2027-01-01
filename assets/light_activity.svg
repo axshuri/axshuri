@@ -7,38 +7,39 @@
   <text x="36" y="40" font-size="14" fill="#1F2328" font-weight="700" letter-spacing="2.5">ACTIVITY / АКТИВНОСТЬ</text>
   <text x="964" y="40" font-size="13" fill="#656D76" font-weight="400" text-anchor="start" direction="rtl" style="direction:rtl">فعالیت</text>
   <line x1="36" y1="56" x2="964" y2="56" stroke="#D0D7DE" stroke-width="1"/>
-  <rect x="54.666666666666664" y="198" width="40" height="2" fill="#EAEEF2"/>
-  <text x="74.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">JAN</text>
+  <rect x="54.666666666666664" y="186" width="40" height="14" fill="#0969DA"/>
+  <text x="74.7" y="180" font-size="9" fill="#656D76" text-anchor="middle">10</text>
+  <text x="74.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">FEB</text>
   <text x="74.7" y="228" font-size="8" fill="#6E7781" text-anchor="middle">2026</text>
-  <rect x="132.0" y="186" width="40" height="14" fill="#0969DA"/>
-  <text x="152.0" y="180" font-size="9" fill="#656D76" text-anchor="middle">10</text>
-  <text x="152.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">FEB</text>
+  <rect x="132.0" y="198" width="40" height="2" fill="#EAEEF2"/>
+  <text x="152.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">MAR</text>
   <rect x="209.33333333333331" y="198" width="40" height="2" fill="#EAEEF2"/>
-  <text x="229.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">MAR</text>
+  <text x="229.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">APR</text>
   <rect x="286.6666666666667" y="198" width="40" height="2" fill="#EAEEF2"/>
-  <text x="306.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">APR</text>
-  <rect x="364.0" y="198" width="40" height="2" fill="#EAEEF2"/>
-  <text x="384.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">MAY</text>
-  <rect x="441.3333333333333" y="177" width="40" height="23" fill="#0969DA"/>
-  <text x="461.3" y="171" font-size="9" fill="#656D76" text-anchor="middle">17</text>
-  <text x="461.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">JUN</text>
-  <rect x="518.6666666666666" y="139" width="40" height="61" fill="#0969DA"/>
-  <text x="538.7" y="133" font-size="9" fill="#656D76" text-anchor="middle">45</text>
-  <text x="538.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">JUL</text>
-  <rect x="595.9999999999999" y="102" width="40" height="98" fill="#0969DA"/>
-  <text x="616.0" y="96" font-size="9" fill="#656D76" text-anchor="middle">72</text>
-  <text x="616.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">AUG</text>
-  <rect x="673.3333333333333" y="169" width="40" height="31" fill="#0969DA"/>
-  <text x="693.3" y="163" font-size="9" fill="#656D76" text-anchor="middle">23</text>
-  <text x="693.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">SEP</text>
-  <rect x="750.6666666666666" y="199" width="40" height="1" fill="#0969DA"/>
-  <text x="770.7" y="193" font-size="9" fill="#656D76" text-anchor="middle">1</text>
-  <text x="770.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">OCT</text>
-  <rect x="827.9999999999999" y="198" width="40" height="2" fill="#EAEEF2"/>
-  <text x="848.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">NOV</text>
-  <rect x="905.3333333333333" y="162" width="40" height="38" fill="#0969DA"/>
-  <text x="925.3" y="156" font-size="9" fill="#656D76" text-anchor="middle">28</text>
-  <text x="925.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">DEC</text>
+  <text x="306.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">MAY</text>
+  <rect x="364.0" y="177" width="40" height="23" fill="#0969DA"/>
+  <text x="384.0" y="171" font-size="9" fill="#656D76" text-anchor="middle">17</text>
+  <text x="384.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">JUN</text>
+  <rect x="441.3333333333333" y="139" width="40" height="61" fill="#0969DA"/>
+  <text x="461.3" y="133" font-size="9" fill="#656D76" text-anchor="middle">45</text>
+  <text x="461.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">JUL</text>
+  <rect x="518.6666666666666" y="102" width="40" height="98" fill="#0969DA"/>
+  <text x="538.7" y="96" font-size="9" fill="#656D76" text-anchor="middle">72</text>
+  <text x="538.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">AUG</text>
+  <rect x="595.9999999999999" y="169" width="40" height="31" fill="#0969DA"/>
+  <text x="616.0" y="163" font-size="9" fill="#656D76" text-anchor="middle">23</text>
+  <text x="616.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">SEP</text>
+  <rect x="673.3333333333333" y="199" width="40" height="1" fill="#0969DA"/>
+  <text x="693.3" y="193" font-size="9" fill="#656D76" text-anchor="middle">1</text>
+  <text x="693.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">OCT</text>
+  <rect x="750.6666666666666" y="198" width="40" height="2" fill="#EAEEF2"/>
+  <text x="770.7" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">NOV</text>
+  <rect x="827.9999999999999" y="162" width="40" height="38" fill="#0969DA"/>
+  <text x="848.0" y="156" font-size="9" fill="#656D76" text-anchor="middle">28</text>
+  <text x="848.0" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">DEC</text>
+  <rect x="905.3333333333333" y="198" width="40" height="2" fill="#EAEEF2"/>
+  <text x="925.3" y="216" font-size="9" fill="#6E7781" text-anchor="middle" letter-spacing="0.8">JAN</text>
+  <text x="925.3" y="228" font-size="8" fill="#6E7781" text-anchor="middle">2027</text>
   <line x1="36" y1="200" x2="964" y2="200" stroke="#D0D7DE" stroke-width="1"/>
   <line x1="36" y1="234" x2="964" y2="234" stroke="#D0D7DE" stroke-width="1"/>
   <text x="36" y="258" font-size="11" fill="#656D76" font-weight="600" letter-spacing="2">LATEST COMMITS / ПОСЛЕДНИЕ КОММИТЫ</text>
